@@ -1,0 +1,114 @@
+[
+ {
+  "id": 1,
+  "time": 1796577506,
+  "title": "予選を避ける",
+  "hypothesis": "analyze: 予選の回収率77%、一般戦127%。優勝戦等を除外すれば荒れを避けられる",
+  "base": {
+   "strat": "in_plus",
+   "params": {
+    "tenji": 2,
+    "motor": 38,
+    "wind": 4,
+    "kind": "fuku",
+    "f_venue": "in_strong",
+    "f_cls1": "B1"
+   }
+  },
+  "variant": {
+   "strat": "in_plus",
+   "params": {
+    "tenji": 2,
+    "motor": 38,
+    "wind": 4,
+    "kind": "fuku",
+    "f_venue": "in_strong",
+    "f_cls1": "B1",
+    "f_type": "no_final"
+   }
+  },
+  "base_desc": "条件が重なった1号艇（tenji=2 motor=38 wind=4 kind=fuku／イン強い場・1号艇B1）",
+  "variant_desc": "条件が重なった1号艇（tenji=2 motor=38 wind=4 kind=fuku／イン強い場・1号艇B1・準優・優勝戦以外）",
+  "window": [
+   "2025-12-07",
+   "2026-12-06"
+  ],
+  "split": "2026-08-19",
+  "result": {
+   "base": {
+    "train": {
+     "races": 313,
+     "stake": 31300,
+     "ret": 34160,
+     "net": 2860,
+     "roi": 109.1,
+     "hit_rate": 78.9,
+     "max_dd": 1320,
+     "max_miss": 4,
+     "z": 2.05
+    },
+    "test": {
+     "races": 174,
+     "stake": 17400,
+     "ret": 20440,
+     "net": 3040,
+     "roi": 117.5,
+     "hit_rate": 75.9,
+     "max_dd": 990,
+     "max_miss": 3,
+     "z": 0.82
+    },
+    "all": {
+     "races": 487,
+     "stake": 48700,
+     "ret": 54600,
+     "net": 5900,
+     "roi": 112.1,
+     "hit_rate": 77.8,
+     "max_dd": 1320,
+     "max_miss": 4,
+     "z": 1.49
+    }
+   },
+   "variant": {
+    "train": {
+     "races": 305,
+     "stake": 30500,
+     "ret": 33360,
+     "net": 2860,
+     "roi": 109.4,
+     "hit_rate": 78.7,
+     "max_dd": 1370,
+     "max_miss": 4,
+     "z": 2.06
+    },
+    "test": {
+     "races": 170,
+     "stake": 17000,
+     "ret": 20220,
+     "net": 3220,
+     "roi": 118.9,
+     "hit_rate": 76.5,
+     "max_dd": 810,
+     "max_miss": 3,
+     "z": 0.86
+    },
+    "all": {
+     "races": 475,
+     "stake": 47500,
+     "ret": 53580,
+     "net": 6080,
+     "roi": 112.8,
+     "hit_rate": 77.9,
+     "max_dd": 1370,
+     "max_miss": 4,
+     "z": 1.53
+    }
+   }
+  },
+  "verdict": "改善",
+  "verdict_reason": "学習期間・検証期間の両方で損益が改善",
+  "adopted": true,
+  "lesson": "準優・優勝戦を除くと学習305R/検証170Rで両期間とも損益改善（回収率109%/119%）。除外は各8R・4Rと小さく差は僅か。次は予選の中で風3〜4mを避ける、昼時間帯を避ける等を試す"
+ }
+]
