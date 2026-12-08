@@ -337,5 +337,231 @@
   "verdict_reason": "改良版の検証期間の購入が60レース未満で、判断材料が足りない",
   "adopted": false,
   "lesson": "ナイターのみは学習99%・検証89%と悪化。時間帯で絞る効果は無し。昼を避けるのも含め時間帯は見送り"
+ },
+ {
+  "id": 4,
+  "time": 1796688438,
+  "title": "1号艇モーター45%以上に絞る",
+  "hypothesis": "analyze: モーター性能が高い1号艇ほど逃げやすいはず。motorを38から45へ",
+  "base": {
+   "strat": "in_plus",
+   "params": {
+    "tenji": 2,
+    "motor": 38,
+    "wind": 4,
+    "kind": "fuku",
+    "f_venue": "in_strong",
+    "f_cls1": "B1",
+    "f_type": "no_final"
+   }
+  },
+  "variant": {
+   "strat": "in_plus",
+   "params": {
+    "tenji": 2,
+    "motor": 45,
+    "wind": 4,
+    "kind": "fuku",
+    "f_venue": "in_strong",
+    "f_cls1": "B1",
+    "f_type": "no_final"
+   }
+  },
+  "base_desc": "条件が重なった1号艇（tenji=2 motor=38 wind=4 kind=fuku／イン強い場・1号艇B1・準優・優勝戦以外）",
+  "variant_desc": "条件が重なった1号艇（tenji=2 motor=45 wind=4 kind=fuku／イン強い場・1号艇B1・準優・優勝戦以外）",
+  "window": [
+   "2025-12-08",
+   "2026-12-07"
+  ],
+  "split": "2026-08-20",
+  "result": {
+   "base": {
+    "train": {
+     "races": 305,
+     "stake": 30500,
+     "ret": 32960,
+     "net": 2460,
+     "roi": 108.1,
+     "hit_rate": 78.7,
+     "max_dd": 1370,
+     "max_miss": 4,
+     "z": 1.83
+    },
+    "test": {
+     "races": 167,
+     "stake": 16700,
+     "ret": 19900,
+     "net": 3200,
+     "roi": 119.2,
+     "hit_rate": 76.0,
+     "max_dd": 810,
+     "max_miss": 3,
+     "z": 0.86
+    },
+    "all": {
+     "races": 472,
+     "stake": 47200,
+     "ret": 52860,
+     "net": 5660,
+     "roi": 112.0,
+     "hit_rate": 77.8,
+     "max_dd": 1370,
+     "max_miss": 4,
+     "z": 1.43
+    }
+   },
+   "variant": {
+    "train": {
+     "races": 105,
+     "stake": 10500,
+     "ret": 11290,
+     "net": 790,
+     "roi": 107.5,
+     "hit_rate": 77.1,
+     "max_dd": 640,
+     "max_miss": 3,
+     "z": 0.94
+    },
+    "test": {
+     "races": 33,
+     "stake": 3300,
+     "ret": 3290,
+     "net": -10,
+     "roi": 99.7,
+     "hit_rate": 72.7,
+     "max_dd": 400,
+     "max_miss": 4,
+     "z": -0.02
+    },
+    "all": {
+     "races": 138,
+     "stake": 13800,
+     "ret": 14580,
+     "net": 780,
+     "roi": 105.7,
+     "hit_rate": 76.1,
+     "max_dd": 760,
+     "max_miss": 4,
+     "z": 0.82
+    }
+   }
+  },
+  "verdict": "判定保留",
+  "verdict_reason": "改良版の検証期間の購入が60レース未満で、判断材料が足りない",
+  "adopted": false,
+  "lesson": "motor45は購入が33Rに減り判定不能。絞り込みでサンプルが痩せるので、モーター軸は見送り。次は別軸(場のin_strong閾値など)"
+ },
+ {
+  "id": 5,
+  "time": 1796688441,
+  "title": "展示タイム1位に絞る",
+  "hypothesis": "展示タイムが最速の1号艇は仕上がりが良く逃げやすい。tenji 2位以内→1位",
+  "base": {
+   "strat": "in_plus",
+   "params": {
+    "tenji": 2,
+    "motor": 38,
+    "wind": 4,
+    "kind": "fuku",
+    "f_venue": "in_strong",
+    "f_cls1": "B1",
+    "f_type": "no_final"
+   }
+  },
+  "variant": {
+   "strat": "in_plus",
+   "params": {
+    "tenji": 1,
+    "motor": 38,
+    "wind": 4,
+    "kind": "fuku",
+    "f_venue": "in_strong",
+    "f_cls1": "B1",
+    "f_type": "no_final"
+   }
+  },
+  "base_desc": "条件が重なった1号艇（tenji=2 motor=38 wind=4 kind=fuku／イン強い場・1号艇B1・準優・優勝戦以外）",
+  "variant_desc": "条件が重なった1号艇（tenji=1 motor=38 wind=4 kind=fuku／イン強い場・1号艇B1・準優・優勝戦以外）",
+  "window": [
+   "2025-12-08",
+   "2026-12-07"
+  ],
+  "split": "2026-08-20",
+  "result": {
+   "base": {
+    "train": {
+     "races": 305,
+     "stake": 30500,
+     "ret": 32960,
+     "net": 2460,
+     "roi": 108.1,
+     "hit_rate": 78.7,
+     "max_dd": 1370,
+     "max_miss": 4,
+     "z": 1.83
+    },
+    "test": {
+     "races": 167,
+     "stake": 16700,
+     "ret": 19900,
+     "net": 3200,
+     "roi": 119.2,
+     "hit_rate": 76.0,
+     "max_dd": 810,
+     "max_miss": 3,
+     "z": 0.86
+    },
+    "all": {
+     "races": 472,
+     "stake": 47200,
+     "ret": 52860,
+     "net": 5660,
+     "roi": 112.0,
+     "hit_rate": 77.8,
+     "max_dd": 1370,
+     "max_miss": 4,
+     "z": 1.43
+    }
+   },
+   "variant": {
+    "train": {
+     "races": 177,
+     "stake": 17700,
+     "ret": 18880,
+     "net": 1180,
+     "roi": 106.7,
+     "hit_rate": 78.5,
+     "max_dd": 730,
+     "max_miss": 4,
+     "z": 1.18
+    },
+    "test": {
+     "races": 103,
+     "stake": 10300,
+     "ret": 13890,
+     "net": 3590,
+     "roi": 134.9,
+     "hit_rate": 77.7,
+     "max_dd": 500,
+     "max_miss": 3,
+     "z": 0.97
+    },
+    "all": {
+     "races": 280,
+     "stake": 28000,
+     "ret": 32770,
+     "net": 4770,
+     "roi": 117.0,
+     "hit_rate": 78.2,
+     "max_dd": 740,
+     "max_miss": 4,
+     "z": 1.25
+    }
+   }
+  },
+  "verdict": "判定保留",
+  "verdict_reason": "片方の期間だけ改善（過去への合わせ込みの可能性）",
+  "adopted": false,
+  "lesson": "展示1位は検証で回収率135%と良いが学習は微減(106.7%)で片側のみ改善。サンプルも浅い。判定保留、データが貯まったら再検証"
  }
 ]
