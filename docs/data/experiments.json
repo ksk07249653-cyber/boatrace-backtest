@@ -563,5 +563,231 @@
   "verdict_reason": "片方の期間だけ改善（過去への合わせ込みの可能性）",
   "adopted": false,
   "lesson": "展示1位は検証で回収率135%と良いが学習は微減(106.7%)で片側のみ改善。サンプルも浅い。判定保留、データが貯まったら再検証"
+ },
+ {
+  "id": 6,
+  "time": 1796774838,
+  "title": "1号艇A級にも広げる",
+  "hypothesis": "B1限定だとサンプルが細る。f_cls1をA（A1/A2）に変えて母数を確保できるか",
+  "base": {
+   "strat": "in_plus",
+   "params": {
+    "tenji": 2,
+    "motor": 38,
+    "wind": 4,
+    "kind": "fuku",
+    "f_venue": "in_strong",
+    "f_cls1": "B1",
+    "f_type": "no_final"
+   }
+  },
+  "variant": {
+   "strat": "in_plus",
+   "params": {
+    "tenji": 2,
+    "motor": 38,
+    "wind": 4,
+    "kind": "fuku",
+    "f_venue": "in_strong",
+    "f_cls1": "A",
+    "f_type": "no_final"
+   }
+  },
+  "base_desc": "条件が重なった1号艇（tenji=2 motor=38 wind=4 kind=fuku／イン強い場・1号艇B1・準優・優勝戦以外）",
+  "variant_desc": "条件が重なった1号艇（tenji=2 motor=38 wind=4 kind=fuku／イン強い場・1号艇A・準優・優勝戦以外）",
+  "window": [
+   "2025-12-09",
+   "2026-12-08"
+  ],
+  "split": "2026-08-21",
+  "result": {
+   "base": {
+    "train": {
+     "races": 308,
+     "stake": 30800,
+     "ret": 33250,
+     "net": 2450,
+     "roi": 108.0,
+     "hit_rate": 78.6,
+     "max_dd": 1370,
+     "max_miss": 4,
+     "z": 1.81
+    },
+    "test": {
+     "races": 165,
+     "stake": 16500,
+     "ret": 19720,
+     "net": 3220,
+     "roi": 119.5,
+     "hit_rate": 76.4,
+     "max_dd": 810,
+     "max_miss": 3,
+     "z": 0.87
+    },
+    "all": {
+     "races": 473,
+     "stake": 47300,
+     "ret": 52970,
+     "net": 5670,
+     "roi": 112.0,
+     "hit_rate": 77.8,
+     "max_dd": 1370,
+     "max_miss": 4,
+     "z": 1.43
+    }
+   },
+   "variant": {
+    "train": {
+     "races": 500,
+     "stake": 50000,
+     "ret": 50320,
+     "net": 320,
+     "roi": 100.6,
+     "hit_rate": 91.4,
+     "max_dd": 1030,
+     "max_miss": 2,
+     "z": 0.34
+    },
+    "test": {
+     "races": 308,
+     "stake": 30800,
+     "ret": 28540,
+     "net": -2260,
+     "roi": 92.7,
+     "hit_rate": 87.7,
+     "max_dd": 2590,
+     "max_miss": 3,
+     "z": -3.54
+    },
+    "all": {
+     "races": 808,
+     "stake": 80800,
+     "ret": 78860,
+     "net": -1940,
+     "roi": 97.6,
+     "hit_rate": 90.0,
+     "max_dd": 2930,
+     "max_miss": 3,
+     "z": -1.71
+    }
+   }
+  },
+  "verdict": "悪化",
+  "verdict_reason": "学習期間・検証期間の両方で損益が悪化",
+  "adopted": false,
+  "lesson": "A級まで広げると検証で回収率92.7%に悪化。B1限定が効いている。A級拡張は見送り。次は場のin_strong閾値や予選内の昼を避ける軸を試す"
+ },
+ {
+  "id": 7,
+  "time": 1796774842,
+  "title": "モーター条件を緩める(33)",
+  "hypothesis": "motor38はサンプルが細る。33に緩め母数を増やしつつ回収率を保てるか",
+  "base": {
+   "strat": "in_plus",
+   "params": {
+    "tenji": 2,
+    "motor": 38,
+    "wind": 4,
+    "kind": "fuku",
+    "f_venue": "in_strong",
+    "f_cls1": "B1",
+    "f_type": "no_final"
+   }
+  },
+  "variant": {
+   "strat": "in_plus",
+   "params": {
+    "tenji": 2,
+    "motor": 33,
+    "wind": 4,
+    "kind": "fuku",
+    "f_venue": "in_strong",
+    "f_cls1": "B1",
+    "f_type": "no_final"
+   }
+  },
+  "base_desc": "条件が重なった1号艇（tenji=2 motor=38 wind=4 kind=fuku／イン強い場・1号艇B1・準優・優勝戦以外）",
+  "variant_desc": "条件が重なった1号艇（tenji=2 motor=33 wind=4 kind=fuku／イン強い場・1号艇B1・準優・優勝戦以外）",
+  "window": [
+   "2025-12-09",
+   "2026-12-08"
+  ],
+  "split": "2026-08-21",
+  "result": {
+   "base": {
+    "train": {
+     "races": 308,
+     "stake": 30800,
+     "ret": 33250,
+     "net": 2450,
+     "roi": 108.0,
+     "hit_rate": 78.6,
+     "max_dd": 1370,
+     "max_miss": 4,
+     "z": 1.81
+    },
+    "test": {
+     "races": 165,
+     "stake": 16500,
+     "ret": 19720,
+     "net": 3220,
+     "roi": 119.5,
+     "hit_rate": 76.4,
+     "max_dd": 810,
+     "max_miss": 3,
+     "z": 0.87
+    },
+    "all": {
+     "races": 473,
+     "stake": 47300,
+     "ret": 52970,
+     "net": 5670,
+     "roi": 112.0,
+     "hit_rate": 77.8,
+     "max_dd": 1370,
+     "max_miss": 4,
+     "z": 1.43
+    }
+   },
+   "variant": {
+    "train": {
+     "races": 525,
+     "stake": 52500,
+     "ret": 54510,
+     "net": 2010,
+     "roi": 103.8,
+     "hit_rate": 75.2,
+     "max_dd": 1350,
+     "max_miss": 4,
+     "z": 1.15
+    },
+    "test": {
+     "races": 282,
+     "stake": 28200,
+     "ret": 33120,
+     "net": 4920,
+     "roi": 117.4,
+     "hit_rate": 77.7,
+     "max_dd": 930,
+     "max_miss": 3,
+     "z": 1.29
+    },
+    "all": {
+     "races": 807,
+     "stake": 80700,
+     "ret": 87630,
+     "net": 6930,
+     "roi": 108.6,
+     "hit_rate": 76.1,
+     "max_dd": 1350,
+     "max_miss": 4,
+     "z": 1.65
+    }
+   }
+  },
+  "verdict": "判定保留",
+  "verdict_reason": "片方の期間だけ改善（過去への合わせ込みの可能性）",
+  "adopted": false,
+  "lesson": "motor33は母数が525R/282Rに増え回収率104%/117%と両期間100%超だが損益改善は片側のみで判定保留。母数確保の候補として、データが貯まったら再検証"
  }
 ]
