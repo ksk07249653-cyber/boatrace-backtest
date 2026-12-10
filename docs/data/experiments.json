@@ -789,5 +789,231 @@
   "verdict_reason": "片方の期間だけ改善（過去への合わせ込みの可能性）",
   "adopted": false,
   "lesson": "motor33は母数が525R/282Rに増え回収率104%/117%と両期間100%超だが損益改善は片側のみで判定保留。母数確保の候補として、データが貯まったら再検証"
+ },
+ {
+  "id": 8,
+  "time": 1796861243,
+  "title": "風速3m以下に絞る",
+  "hypothesis": "analyze: 風3〜4mで回収率63%。wind4→3で荒れを避ける(wind2は保留済みなので中間)",
+  "base": {
+   "strat": "in_plus",
+   "params": {
+    "tenji": 2,
+    "motor": 38,
+    "wind": 4,
+    "kind": "fuku",
+    "f_venue": "in_strong",
+    "f_cls1": "B1",
+    "f_type": "no_final"
+   }
+  },
+  "variant": {
+   "strat": "in_plus",
+   "params": {
+    "tenji": 2,
+    "motor": 38,
+    "wind": 3,
+    "kind": "fuku",
+    "f_venue": "in_strong",
+    "f_cls1": "B1",
+    "f_type": "no_final"
+   }
+  },
+  "base_desc": "条件が重なった1号艇（tenji=2 motor=38 wind=4 kind=fuku／イン強い場・1号艇B1・準優・優勝戦以外）",
+  "variant_desc": "条件が重なった1号艇（tenji=2 motor=38 wind=3 kind=fuku／イン強い場・1号艇B1・準優・優勝戦以外）",
+  "window": [
+   "2025-12-10",
+   "2026-12-09"
+  ],
+  "split": "2026-08-22",
+  "result": {
+   "base": {
+    "train": {
+     "races": 312,
+     "stake": 31200,
+     "ret": 33620,
+     "net": 2420,
+     "roi": 107.8,
+     "hit_rate": 78.5,
+     "max_dd": 1370,
+     "max_miss": 4,
+     "z": 1.78
+    },
+    "test": {
+     "races": 163,
+     "stake": 16300,
+     "ret": 19450,
+     "net": 3150,
+     "roi": 119.3,
+     "hit_rate": 76.1,
+     "max_dd": 810,
+     "max_miss": 3,
+     "z": 0.85
+    },
+    "all": {
+     "races": 475,
+     "stake": 47500,
+     "ret": 53070,
+     "net": 5570,
+     "roi": 111.7,
+     "hit_rate": 77.7,
+     "max_dd": 1370,
+     "max_miss": 4,
+     "z": 1.41
+    }
+   },
+   "variant": {
+    "train": {
+     "races": 264,
+     "stake": 26400,
+     "ret": 27470,
+     "net": 1070,
+     "roi": 104.1,
+     "hit_rate": 77.7,
+     "max_dd": 1440,
+     "max_miss": 4,
+     "z": 0.87
+    },
+    "test": {
+     "races": 142,
+     "stake": 14200,
+     "ret": 17420,
+     "net": 3220,
+     "roi": 122.7,
+     "hit_rate": 77.5,
+     "max_dd": 670,
+     "max_miss": 3,
+     "z": 0.87
+    },
+    "all": {
+     "races": 406,
+     "stake": 40600,
+     "ret": 44890,
+     "net": 4290,
+     "roi": 110.6,
+     "hit_rate": 77.6,
+     "max_dd": 1470,
+     "max_miss": 4,
+     "z": 1.1
+    }
+   }
+  },
+  "verdict": "判定保留",
+  "verdict_reason": "片方の期間だけ改善（過去への合わせ込みの可能性）",
+  "adopted": false,
+  "lesson": "wind3は学習のみ微悪化/検証は改善で片側のみ。風軸はwind2,3とも保留で、風での絞り込みは打ち止め。次は別軸"
+ },
+ {
+  "id": 9,
+  "time": 1796861247,
+  "title": "モーター35%に緩める",
+  "hypothesis": "motor33は両期間100%超だが保留。38と33の中間35で母数と回収率の両立を探す",
+  "base": {
+   "strat": "in_plus",
+   "params": {
+    "tenji": 2,
+    "motor": 38,
+    "wind": 4,
+    "kind": "fuku",
+    "f_venue": "in_strong",
+    "f_cls1": "B1",
+    "f_type": "no_final"
+   }
+  },
+  "variant": {
+   "strat": "in_plus",
+   "params": {
+    "tenji": 2,
+    "motor": 35,
+    "wind": 4,
+    "kind": "fuku",
+    "f_venue": "in_strong",
+    "f_cls1": "B1",
+    "f_type": "no_final"
+   }
+  },
+  "base_desc": "条件が重なった1号艇（tenji=2 motor=38 wind=4 kind=fuku／イン強い場・1号艇B1・準優・優勝戦以外）",
+  "variant_desc": "条件が重なった1号艇（tenji=2 motor=35 wind=4 kind=fuku／イン強い場・1号艇B1・準優・優勝戦以外）",
+  "window": [
+   "2025-12-10",
+   "2026-12-09"
+  ],
+  "split": "2026-08-22",
+  "result": {
+   "base": {
+    "train": {
+     "races": 312,
+     "stake": 31200,
+     "ret": 33620,
+     "net": 2420,
+     "roi": 107.8,
+     "hit_rate": 78.5,
+     "max_dd": 1370,
+     "max_miss": 4,
+     "z": 1.78
+    },
+    "test": {
+     "races": 163,
+     "stake": 16300,
+     "ret": 19450,
+     "net": 3150,
+     "roi": 119.3,
+     "hit_rate": 76.1,
+     "max_dd": 810,
+     "max_miss": 3,
+     "z": 0.85
+    },
+    "all": {
+     "races": 475,
+     "stake": 47500,
+     "ret": 53070,
+     "net": 5570,
+     "roi": 111.7,
+     "hit_rate": 77.7,
+     "max_dd": 1370,
+     "max_miss": 4,
+     "z": 1.41
+    }
+   },
+   "variant": {
+    "train": {
+     "races": 442,
+     "stake": 44200,
+     "ret": 46840,
+     "net": 2640,
+     "roi": 106.0,
+     "hit_rate": 76.2,
+     "max_dd": 1130,
+     "max_miss": 3,
+     "z": 1.62
+    },
+    "test": {
+     "races": 229,
+     "stake": 22900,
+     "ret": 27060,
+     "net": 4160,
+     "roi": 118.2,
+     "hit_rate": 76.4,
+     "max_dd": 950,
+     "max_miss": 3,
+     "z": 1.1
+    },
+    "all": {
+     "races": 671,
+     "stake": 67100,
+     "ret": 73900,
+     "net": 6800,
+     "roi": 110.1,
+     "hit_rate": 76.3,
+     "max_dd": 1130,
+     "max_miss": 3,
+     "z": 1.65
+    }
+   }
+  },
+  "verdict": "改善",
+  "verdict_reason": "学習期間・検証期間の両方で損益が改善",
+  "adopted": true,
+  "lesson": "motor35は学習106.0%/検証118.2%と両期間で損益改善、母数も442R/229Rに増えた。gridに追加。次はtenji緩和やmotor33との比較"
  }
 ]

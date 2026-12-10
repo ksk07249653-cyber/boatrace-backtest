@@ -150,6 +150,17 @@ def in_plus(view, hist, tenji, motor, wind, kind):
     return [(kind, "1")]
 
 
+def in_tenji_margin(view, hist, margin, kind):
+    """1号艇の展示タイムが、2号艇〜6号艇の最速より margin 秒以上速いときだけ1号艇を買う（直前情報のみ）。
+    「展示タイムは同レース内の差を見る」「差がはっきりしたときだけ信頼できる」という解説に基づく。"""
+    t = view["pre"]["tenji"]
+    if any(x is None for x in t):
+        return []
+    if min(t[1:]) - t[0] < margin:
+        return []
+    return [(kind, "1")]
+
+
 def upset_2f(view, hist, maxgap, points):
     """1号艇が弱い（勝率で他艇に maxgap 点以上劣る）レースで、強い2艇の2連複を買う（荒れ狙い）。"""
     if gap1(view) > -maxgap:
@@ -181,9 +192,12 @@ STRATEGIES = {
                     {"tenji": 2, "motor": 38, "wind": 4, "kind": "fuku", "f_venue": "in_strong", "f_cls1": "B1"},
                     {"tenji": 2, "motor": 38, "wind": 4, "kind": "fuku", "f_cls1": "B1"},
                     {"tenji": 2, "motor": 38, "wind": 4, "kind": "fuku", "f_venue": "in_strong", "f_cls1": "B1", "f_type": "no_final"},
+                    {"tenji": 2, "motor": 35, "wind": 4, "kind": "fuku", "f_venue": "in_strong", "f_cls1": "B1", "f_type": "no_final"},
                 ]},
     "in_underdog": {"label": "格下の1号艇", "func": in_underdog,
                     "grid": _grid(below=[0.5, 1.0, 1.5, 2.0], kind=["tan", "fuku"])},
+    "in_tenji_margin": {"label": "展示タイムで抜けた1号艇", "func": in_tenji_margin,
+                        "grid": _grid(margin=[0.0, 0.01, 0.02, 0.03], kind=["tan", "fuku"])},
     "upset_2f": {"label": "1号艇が弱いレースの2連複", "func": upset_2f,
                  "grid": _grid(maxgap=[0.5, 1.0, 2.0], points=[1, 3])},
 }
