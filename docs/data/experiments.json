@@ -1469,5 +1469,118 @@
   "verdict_reason": "学習期間・検証期間の両方で損益が悪化",
   "adopted": false,
   "lesson": "午前限定は回収率116%/149%と高いが母数が134R/65Rに減り損益は悪化。実運用(forward)では午前が負けており、1年検証と逆なので過学習の疑い。時間帯軸は打ち止め"
+ },
+ {
+  "id": 14,
+  "time": 1797120449,
+  "title": "モーター33%に緩める",
+  "hypothesis": "motor38→35が改善だったため、さらに33へ緩めて母数を増やせるか(実験9の次の一手)",
+  "base": {
+   "strat": "in_plus",
+   "params": {
+    "tenji": 2,
+    "motor": 35,
+    "wind": 4,
+    "kind": "fuku",
+    "f_venue": "in_strong",
+    "f_cls1": "B1",
+    "f_type": "no_final"
+   }
+  },
+  "variant": {
+   "strat": "in_plus",
+   "params": {
+    "tenji": 2,
+    "motor": 33,
+    "wind": 4,
+    "kind": "fuku",
+    "f_venue": "in_strong",
+    "f_cls1": "B1",
+    "f_type": "no_final"
+   }
+  },
+  "base_desc": "条件が重なった1号艇（tenji=2 motor=35 wind=4 kind=fuku／イン強い場・1号艇B1・準優・優勝戦以外）",
+  "variant_desc": "条件が重なった1号艇（tenji=2 motor=33 wind=4 kind=fuku／イン強い場・1号艇B1・準優・優勝戦以外）",
+  "window": [
+   "2025-12-13",
+   "2026-12-12"
+  ],
+  "split": "2026-08-25",
+  "result": {
+   "base": {
+    "train": {
+     "races": 453,
+     "stake": 45300,
+     "ret": 51700,
+     "net": 6400,
+     "roi": 114.1,
+     "hit_rate": 76.2,
+     "max_dd": 1130,
+     "max_miss": 3,
+     "z": 1.61
+    },
+    "test": {
+     "races": 227,
+     "stake": 22700,
+     "ret": 23380,
+     "net": 680,
+     "roi": 103.0,
+     "hit_rate": 77.1,
+     "max_dd": 950,
+     "max_miss": 3,
+     "z": 0.64
+    },
+    "all": {
+     "races": 680,
+     "stake": 68000,
+     "ret": 75080,
+     "net": 7080,
+     "roi": 110.4,
+     "hit_rate": 76.5,
+     "max_dd": 1130,
+     "max_miss": 3,
+     "z": 1.72
+    }
+   },
+   "variant": {
+    "train": {
+     "races": 542,
+     "stake": 54200,
+     "ret": 60070,
+     "net": 5870,
+     "roi": 110.8,
+     "hit_rate": 75.3,
+     "max_dd": 1350,
+     "max_miss": 4,
+     "z": 1.45
+    },
+    "test": {
+     "races": 279,
+     "stake": 27900,
+     "ret": 29200,
+     "net": 1300,
+     "roi": 104.7,
+     "hit_rate": 78.1,
+     "max_dd": 930,
+     "max_miss": 3,
+     "z": 1.14
+    },
+    "all": {
+     "races": 821,
+     "stake": 82100,
+     "ret": 89270,
+     "net": 7170,
+     "roi": 108.7,
+     "hit_rate": 76.2,
+     "max_dd": 1350,
+     "max_miss": 4,
+     "z": 1.71
+    }
+   }
+  },
+  "verdict": "判定保留",
+  "verdict_reason": "片方の期間だけ改善（過去への合わせ込みの可能性）",
+  "adopted": false,
+  "lesson": "motor33は学習は損益減/検証のみ改善で判定保留。motor35のままが無難。次はtenji/motorではなく、2号艇以降との展示差など別軸を試す"
  }
 ]
