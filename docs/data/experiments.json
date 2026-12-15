@@ -1808,5 +1808,231 @@
   "verdict_reason": "学習期間・検証期間の両方で損益が悪化",
   "adopted": false,
   "lesson": "B級全体に広げても母数はほぼ増えず(B2は少ない)損益は両期間悪化。級別軸は打ち止め。次は別軸（他艇との展示差）"
+ },
+ {
+  "id": 17,
+  "time": 1797293238,
+  "title": "風速上限を3mに絞る",
+  "hypothesis": "forwardで3〜4mが回収率67%と負け。強風を避ければ改善",
+  "base": {
+   "strat": "in_plus",
+   "params": {
+    "tenji": 2,
+    "motor": 35,
+    "wind": 4,
+    "kind": "fuku",
+    "f_venue": "in_strong",
+    "f_cls1": "B1",
+    "f_type": "no_final"
+   }
+  },
+  "variant": {
+   "strat": "in_plus",
+   "params": {
+    "tenji": 2,
+    "motor": 35,
+    "wind": 3,
+    "kind": "fuku",
+    "f_venue": "in_strong",
+    "f_cls1": "B1",
+    "f_type": "no_final"
+   }
+  },
+  "base_desc": "条件が重なった1号艇（tenji=2 motor=35 wind=4 kind=fuku／イン強い場・1号艇B1・準優・優勝戦以外）",
+  "variant_desc": "条件が重なった1号艇（tenji=2 motor=35 wind=3 kind=fuku／イン強い場・1号艇B1・準優・優勝戦以外）",
+  "window": [
+   "2025-12-15",
+   "2026-12-14"
+  ],
+  "split": "2026-08-27",
+  "result": {
+   "base": {
+    "train": {
+     "races": 458,
+     "stake": 45800,
+     "ret": 52120,
+     "net": 6320,
+     "roi": 113.8,
+     "hit_rate": 76.0,
+     "max_dd": 1130,
+     "max_miss": 3,
+     "z": 1.58
+    },
+    "test": {
+     "races": 225,
+     "stake": 22500,
+     "ret": 23010,
+     "net": 510,
+     "roi": 102.3,
+     "hit_rate": 76.9,
+     "max_dd": 950,
+     "max_miss": 3,
+     "z": 0.48
+    },
+    "all": {
+     "races": 683,
+     "stake": 68300,
+     "ret": 75130,
+     "net": 6830,
+     "roi": 110.0,
+     "hit_rate": 76.3,
+     "max_dd": 1130,
+     "max_miss": 3,
+     "z": 1.66
+    }
+   },
+   "variant": {
+    "train": {
+     "races": 383,
+     "stake": 38300,
+     "ret": 43180,
+     "net": 4880,
+     "roi": 112.7,
+     "hit_rate": 75.5,
+     "max_dd": 1030,
+     "max_miss": 4,
+     "z": 1.24
+    },
+    "test": {
+     "races": 194,
+     "stake": 19400,
+     "ret": 20010,
+     "net": 610,
+     "roi": 103.1,
+     "hit_rate": 78.9,
+     "max_dd": 720,
+     "max_miss": 3,
+     "z": 0.69
+    },
+    "all": {
+     "races": 577,
+     "stake": 57700,
+     "ret": 63190,
+     "net": 5490,
+     "roi": 109.5,
+     "hit_rate": 76.6,
+     "max_dd": 1030,
+     "max_miss": 4,
+     "z": 1.36
+    }
+   }
+  },
+  "verdict": "判定保留",
+  "verdict_reason": "片方の期間だけ改善（過去への合わせ込みの可能性）",
+  "adopted": false,
+  "lesson": "風速3m以下は回収率が僅かに上がるが損益は片期間のみ改善で判定保留。風速軸は打ち止め。次は他艇との展示差を試す"
+ },
+ {
+  "id": 18,
+  "time": 1797293242,
+  "title": "展示タイム1位のみ",
+  "hypothesis": "展示1位に絞れば質が上がる",
+  "base": {
+   "strat": "in_plus",
+   "params": {
+    "tenji": 2,
+    "motor": 35,
+    "wind": 4,
+    "kind": "fuku",
+    "f_venue": "in_strong",
+    "f_cls1": "B1",
+    "f_type": "no_final"
+   }
+  },
+  "variant": {
+   "strat": "in_plus",
+   "params": {
+    "tenji": 1,
+    "motor": 35,
+    "wind": 4,
+    "kind": "fuku",
+    "f_venue": "in_strong",
+    "f_cls1": "B1",
+    "f_type": "no_final"
+   }
+  },
+  "base_desc": "条件が重なった1号艇（tenji=2 motor=35 wind=4 kind=fuku／イン強い場・1号艇B1・準優・優勝戦以外）",
+  "variant_desc": "条件が重なった1号艇（tenji=1 motor=35 wind=4 kind=fuku／イン強い場・1号艇B1・準優・優勝戦以外）",
+  "window": [
+   "2025-12-15",
+   "2026-12-14"
+  ],
+  "split": "2026-08-27",
+  "result": {
+   "base": {
+    "train": {
+     "races": 458,
+     "stake": 45800,
+     "ret": 52120,
+     "net": 6320,
+     "roi": 113.8,
+     "hit_rate": 76.0,
+     "max_dd": 1130,
+     "max_miss": 3,
+     "z": 1.58
+    },
+    "test": {
+     "races": 225,
+     "stake": 22500,
+     "ret": 23010,
+     "net": 510,
+     "roi": 102.3,
+     "hit_rate": 76.9,
+     "max_dd": 950,
+     "max_miss": 3,
+     "z": 0.48
+    },
+    "all": {
+     "races": 683,
+     "stake": 68300,
+     "ret": 75130,
+     "net": 6830,
+     "roi": 110.0,
+     "hit_rate": 76.3,
+     "max_dd": 1130,
+     "max_miss": 3,
+     "z": 1.66
+    }
+   },
+   "variant": {
+    "train": {
+     "races": 258,
+     "stake": 25800,
+     "ret": 30820,
+     "net": 5020,
+     "roi": 119.5,
+     "hit_rate": 76.7,
+     "max_dd": 730,
+     "max_miss": 4,
+     "z": 1.31
+    },
+    "test": {
+     "races": 141,
+     "stake": 14100,
+     "ret": 14400,
+     "net": 300,
+     "roi": 102.1,
+     "hit_rate": 78.7,
+     "max_dd": 580,
+     "max_miss": 3,
+     "z": 0.39
+    },
+    "all": {
+     "races": 399,
+     "stake": 39900,
+     "ret": 45220,
+     "net": 5320,
+     "roi": 113.3,
+     "hit_rate": 77.4,
+     "max_dd": 730,
+     "max_miss": 4,
+     "z": 1.37
+    }
+   }
+  },
+  "verdict": "悪化",
+  "verdict_reason": "学習期間・検証期間の両方で損益が悪化",
+  "adopted": false,
+  "lesson": "展示1位限定は母数が減り両期間で損益悪化。展示順位軸は2位以内のままが無難。次は2号艇以降との展示差など別軸"
  }
 ]

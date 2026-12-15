@@ -1,47 +1,47 @@
 {
- "updated": 1797206832,
+ "updated": 1797293230,
  "overall": {
-  "n": 42,
-  "stake": 38400,
-  "payout": 33720,
+  "n": 43,
+  "stake": 39300,
+  "payout": 34620,
   "net": -4680,
-  "hit_rate": 69.0,
-  "roi": 87.8,
-  "avg_hit_pay": 1163
+  "hit_rate": 69.8,
+  "roi": 88.1,
+  "avg_hit_pay": 1154
  },
  "recent_7d": {
-  "n": 9,
-  "stake": 8100,
-  "payout": 5580,
+  "n": 10,
+  "stake": 9000,
+  "payout": 6480,
   "net": -2520,
-  "hit_rate": 66.7,
-  "roi": 68.9,
-  "avg_hit_pay": 930
+  "hit_rate": 70.0,
+  "roi": 72.0,
+  "avg_hit_pay": 926
  },
  "max_miss": 3,
  "breakdown": {
   "手法": [
    {
     "group": "条件が重なった1号艇",
-    "n": 42,
-    "stake": 38400,
-    "payout": 33720,
+    "n": 43,
+    "stake": 39300,
+    "payout": 34620,
     "net": -4680,
-    "hit_rate": 69.0,
-    "roi": 87.8,
-    "avg_hit_pay": 1163
+    "hit_rate": 69.8,
+    "roi": 88.1,
+    "avg_hit_pay": 1154
    }
   ],
   "券種": [
    {
     "group": "複勝",
-    "n": 42,
-    "stake": 38400,
-    "payout": 33720,
+    "n": 43,
+    "stake": 39300,
+    "payout": 34620,
     "net": -4680,
-    "hit_rate": 69.0,
-    "roi": 87.8,
-    "avg_hit_pay": 1163
+    "hit_rate": 69.8,
+    "roi": 88.1,
+    "avg_hit_pay": 1154
    }
   ],
   "場": [
@@ -67,13 +67,13 @@
    },
    {
     "group": "徳山",
-    "n": 6,
-    "stake": 5400,
-    "payout": 4770,
+    "n": 7,
+    "stake": 6300,
+    "payout": 5670,
     "net": -630,
-    "hit_rate": 66.7,
-    "roi": 88.3,
-    "avg_hit_pay": 1192
+    "hit_rate": 71.4,
+    "roi": 90.0,
+    "avg_hit_pay": 1134
    },
    {
     "group": "尼崎",
@@ -108,6 +108,16 @@
     "avg_hit_pay": 1178
    },
    {
+    "group": "予選",
+    "n": 25,
+    "stake": 22900,
+    "payout": 17980,
+    "net": -4920,
+    "hit_rate": 68.0,
+    "roi": 78.5,
+    "avg_hit_pay": 1058
+   },
+   {
     "group": "特選・選抜など",
     "n": 5,
     "stake": 4700,
@@ -116,28 +126,18 @@
     "hit_rate": 40.0,
     "roi": 78.3,
     "avg_hit_pay": 1840
-   },
-   {
-    "group": "予選",
-    "n": 24,
-    "stake": 22000,
-    "payout": 17080,
-    "net": -4920,
-    "hit_rate": 66.7,
-    "roi": 77.6,
-    "avg_hit_pay": 1068
    }
   ],
   "1号艇の級別": [
    {
     "group": "B1",
-    "n": 42,
-    "stake": 38400,
-    "payout": 33720,
+    "n": 43,
+    "stake": 39300,
+    "payout": 34620,
     "net": -4680,
-    "hit_rate": 69.0,
-    "roi": 87.8,
-    "avg_hit_pay": 1163
+    "hit_rate": 69.8,
+    "roi": 88.1,
+    "avg_hit_pay": 1154
    }
   ],
   "締切時刻帯": [
@@ -163,13 +163,13 @@
    },
    {
     "group": "午前",
-    "n": 11,
-    "stake": 10000,
-    "payout": 7110,
+    "n": 12,
+    "stake": 10900,
+    "payout": 8010,
     "net": -2890,
-    "hit_rate": 54.5,
-    "roi": 71.1,
-    "avg_hit_pay": 1185
+    "hit_rate": 58.3,
+    "roi": 73.5,
+    "avg_hit_pay": 1144
    },
    {
     "group": "昼",
@@ -185,13 +185,13 @@
   "勝率差": [
    {
     "group": "1号艇が下",
-    "n": 37,
-    "stake": 33900,
-    "payout": 31020,
+    "n": 38,
+    "stake": 34800,
+    "payout": 31920,
     "net": -2880,
-    "hit_rate": 70.3,
-    "roi": 91.5,
-    "avg_hit_pay": 1193
+    "hit_rate": 71.1,
+    "roi": 91.7,
+    "avg_hit_pay": 1182
    },
    {
     "group": "1号艇が0〜1点上",
@@ -227,13 +227,13 @@
    },
    {
     "group": "3〜4m",
-    "n": 11,
-    "stake": 10000,
-    "payout": 6390,
+    "n": 12,
+    "stake": 10900,
+    "payout": 7290,
     "net": -3610,
-    "hit_rate": 54.5,
-    "roi": 63.9,
-    "avg_hit_pay": 1065
+    "hit_rate": 58.3,
+    "roi": 66.9,
+    "avg_hit_pay": 1041
    }
   ],
   "払戻倍率": [
@@ -249,13 +249,13 @@
    },
    {
     "group": "〜1.5倍",
-    "n": 24,
-    "stake": 21800,
-    "payout": 24460,
+    "n": 25,
+    "stake": 22700,
+    "payout": 25360,
     "net": 2660,
     "hit_rate": 100.0,
-    "roi": 112.2,
-    "avg_hit_pay": 1019
+    "roi": 111.7,
+    "avg_hit_pay": 1014
    },
    {
     "group": "外れ・返還",
@@ -270,8 +270,8 @@
   ]
  },
  "findings": [
-  "購入はまだ 42 レースで、傾向を判断するには少なめ（舟券は当たり外れの振れ幅が大きいので100レース以上が目安）。",
-  "悪い点: 通算の回収率 87.8%（100%未満）。控除率25%の壁を越えられていない。"
+  "購入はまだ 43 レースで、傾向を判断するには少なめ（舟券は当たり外れの振れ幅が大きいので100レース以上が目安）。",
+  "悪い点: 通算の回収率 88.1%（100%未満）。控除率25%の壁を越えられていない。"
  ],
  "source": "main"
 }
