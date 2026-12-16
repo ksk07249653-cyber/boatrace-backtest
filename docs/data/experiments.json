@@ -2034,5 +2034,116 @@
   "verdict_reason": "学習期間・検証期間の両方で損益が悪化",
   "adopted": false,
   "lesson": "展示1位限定は母数が減り両期間で損益悪化。展示順位軸は2位以内のままが無難。次は2号艇以降との展示差など別軸"
+ },
+ {
+  "id": 19,
+  "time": 1797379652,
+  "title": "展示差(2〜6号艇最速との差)で絞る",
+  "hypothesis": "展示1位限定は母数減で悪化。相対差0.02秒以上に条件を変えれば母数を保てるかも。in_tenji_margin に同じ場・級別・種別フィルタを付けて比較",
+  "base": {
+   "strat": "in_plus",
+   "params": {
+    "tenji": 2,
+    "motor": 35,
+    "wind": 4,
+    "kind": "fuku",
+    "f_venue": "in_strong",
+    "f_cls1": "B1",
+    "f_type": "no_final"
+   }
+  },
+  "variant": {
+   "strat": "in_tenji_margin",
+   "params": {
+    "margin": 0.02,
+    "kind": "fuku",
+    "f_venue": "in_strong",
+    "f_cls1": "B1",
+    "f_type": "no_final"
+   }
+  },
+  "base_desc": "条件が重なった1号艇（tenji=2 motor=35 wind=4 kind=fuku／イン強い場・1号艇B1・準優・優勝戦以外）",
+  "variant_desc": "展示タイムで抜けた1号艇（margin=0.02 kind=fuku／イン強い場・1号艇B1・準優・優勝戦以外）",
+  "window": [
+   "2025-12-16",
+   "2026-12-15"
+  ],
+  "split": "2026-08-28",
+  "result": {
+   "base": {
+    "train": {
+     "races": 457,
+     "stake": 45700,
+     "ret": 52020,
+     "net": 6320,
+     "roi": 113.8,
+     "hit_rate": 75.9,
+     "max_dd": 1130,
+     "max_miss": 3,
+     "z": 1.58
+    },
+    "test": {
+     "races": 224,
+     "stake": 22400,
+     "ret": 22910,
+     "net": 510,
+     "roi": 102.3,
+     "hit_rate": 76.8,
+     "max_dd": 950,
+     "max_miss": 3,
+     "z": 0.48
+    },
+    "all": {
+     "races": 681,
+     "stake": 68100,
+     "ret": 74930,
+     "net": 6830,
+     "roi": 110.0,
+     "hit_rate": 76.2,
+     "max_dd": 1130,
+     "max_miss": 3,
+     "z": 1.66
+    }
+   },
+   "variant": {
+    "train": {
+     "races": 295,
+     "stake": 29500,
+     "ret": 33940,
+     "net": 4440,
+     "roi": 115.1,
+     "hit_rate": 72.9,
+     "max_dd": 1260,
+     "max_miss": 5,
+     "z": 1.13
+    },
+    "test": {
+     "races": 157,
+     "stake": 15700,
+     "ret": 15900,
+     "net": 200,
+     "roi": 101.3,
+     "hit_rate": 78.3,
+     "max_dd": 660,
+     "max_miss": 3,
+     "z": 0.25
+    },
+    "all": {
+     "races": 452,
+     "stake": 45200,
+     "ret": 49840,
+     "net": 4640,
+     "roi": 110.3,
+     "hit_rate": 74.8,
+     "max_dd": 1260,
+     "max_miss": 5,
+     "z": 1.16
+    }
+   }
+  },
+  "verdict": "悪化",
+  "verdict_reason": "学習期間・検証期間の両方で損益が悪化",
+  "adopted": false,
+  "lesson": "展示差0.02秒以上は母数が減り損益は両期間悪化。展示タイム系の絞り込みはほぼ打ち止め。次は1号艇以外の艇(2号艇の勝率・モーター)の弱さを条件にする、または複勝の買い目を変える軸を試す"
  }
 ]
