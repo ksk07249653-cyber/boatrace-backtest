@@ -2372,5 +2372,232 @@
   "verdict_reason": "学習期間・検証期間の両方で損益が悪化",
   "adopted": false,
   "lesson": "motor40に上げると検証期間で回収率92%に悪化。motor35のままが無難。モーター軸は打ち止め"
+ },
+ {
+  "id": 22,
+  "time": 1797552441,
+  "title": "一般戦に絞る",
+  "hypothesis": "forwardで予選は回収率79%、一般戦は112%。f_type=ippanに絞れば改善するか",
+  "base": {
+   "strat": "in_plus",
+   "params": {
+    "tenji": 2,
+    "motor": 35,
+    "wind": 4,
+    "kind": "fuku",
+    "f_venue": "in_strong",
+    "f_cls1": "B1",
+    "f_type": "no_final"
+   }
+  },
+  "variant": {
+   "strat": "in_plus",
+   "params": {
+    "tenji": 2,
+    "motor": 35,
+    "wind": 4,
+    "kind": "fuku",
+    "f_venue": "in_strong",
+    "f_cls1": "B1",
+    "f_type": "ippan"
+   }
+  },
+  "base_desc": "条件が重なった1号艇（tenji=2 motor=35 wind=4 kind=fuku／イン強い場・1号艇B1・準優・優勝戦以外）",
+  "variant_desc": "条件が重なった1号艇（tenji=2 motor=35 wind=4 kind=fuku／イン強い場・1号艇B1・一般戦）",
+  "window": [
+   "2025-12-18",
+   "2026-12-17"
+  ],
+  "split": "2026-08-30",
+  "result": {
+   "base": {
+    "train": {
+     "races": 455,
+     "stake": 45500,
+     "ret": 51720,
+     "net": 6220,
+     "roi": 113.7,
+     "hit_rate": 75.8,
+     "max_dd": 1130,
+     "max_miss": 3,
+     "z": 1.56
+    },
+    "test": {
+     "races": 223,
+     "stake": 22300,
+     "ret": 22890,
+     "net": 590,
+     "roi": 102.6,
+     "hit_rate": 77.1,
+     "max_dd": 950,
+     "max_miss": 3,
+     "z": 0.56
+    },
+    "all": {
+     "races": 678,
+     "stake": 67800,
+     "ret": 74610,
+     "net": 6810,
+     "roi": 110.0,
+     "hit_rate": 76.3,
+     "max_dd": 1130,
+     "max_miss": 3,
+     "z": 1.65
+    }
+   },
+   "variant": {
+    "train": {
+     "races": 136,
+     "stake": 13600,
+     "ret": 14050,
+     "net": 450,
+     "roi": 103.3,
+     "hit_rate": 81.6,
+     "max_dd": 640,
+     "max_miss": 3,
+     "z": 0.61
+    },
+    "test": {
+     "races": 67,
+     "stake": 6700,
+     "ret": 7180,
+     "net": 480,
+     "roi": 107.2,
+     "hit_rate": 80.6,
+     "max_dd": 260,
+     "max_miss": 2,
+     "z": 0.76
+    },
+    "all": {
+     "races": 203,
+     "stake": 20300,
+     "ret": 21230,
+     "net": 930,
+     "roi": 104.6,
+     "hit_rate": 81.3,
+     "max_dd": 760,
+     "max_miss": 3,
+     "z": 0.96
+    }
+   }
+  },
+  "verdict": "悪化",
+  "verdict_reason": "学習期間・検証期間の両方で損益が悪化",
+  "adopted": false,
+  "lesson": "一般戦限定は母数が約1/3に減り両期間で損益悪化。種別軸はno_finalのままが無難。次は2号艇以降の弱さ(他艇の勝率・モーター)を条件にする軸を試す"
+ },
+ {
+  "id": 23,
+  "time": 1797552444,
+  "title": "ナイターを除き17時前に絞る",
+  "hypothesis": "午前・昼が弱く夕方も微損。night単独は母数不足だったので、day(17時前)ではなく別の切り口として17時前のみの成績を確認",
+  "base": {
+   "strat": "in_plus",
+   "params": {
+    "tenji": 2,
+    "motor": 35,
+    "wind": 4,
+    "kind": "fuku",
+    "f_venue": "in_strong",
+    "f_cls1": "B1",
+    "f_type": "no_final"
+   }
+  },
+  "variant": {
+   "strat": "in_plus",
+   "params": {
+    "tenji": 2,
+    "motor": 35,
+    "wind": 4,
+    "kind": "fuku",
+    "f_venue": "in_strong",
+    "f_cls1": "B1",
+    "f_type": "no_final",
+    "f_time": "day"
+   }
+  },
+  "base_desc": "条件が重なった1号艇（tenji=2 motor=35 wind=4 kind=fuku／イン強い場・1号艇B1・準優・優勝戦以外）",
+  "variant_desc": "条件が重なった1号艇（tenji=2 motor=35 wind=4 kind=fuku／イン強い場・1号艇B1・準優・優勝戦以外・昼）",
+  "window": [
+   "2025-12-18",
+   "2026-12-17"
+  ],
+  "split": "2026-08-30",
+  "result": {
+   "base": {
+    "train": {
+     "races": 455,
+     "stake": 45500,
+     "ret": 51720,
+     "net": 6220,
+     "roi": 113.7,
+     "hit_rate": 75.8,
+     "max_dd": 1130,
+     "max_miss": 3,
+     "z": 1.56
+    },
+    "test": {
+     "races": 223,
+     "stake": 22300,
+     "ret": 22890,
+     "net": 590,
+     "roi": 102.6,
+     "hit_rate": 77.1,
+     "max_dd": 950,
+     "max_miss": 3,
+     "z": 0.56
+    },
+    "all": {
+     "races": 678,
+     "stake": 67800,
+     "ret": 74610,
+     "net": 6810,
+     "roi": 110.0,
+     "hit_rate": 76.3,
+     "max_dd": 1130,
+     "max_miss": 3,
+     "z": 1.65
+    }
+   },
+   "variant": {
+    "train": {
+     "races": 311,
+     "stake": 31100,
+     "ret": 37200,
+     "net": 6100,
+     "roi": 119.6,
+     "hit_rate": 77.8,
+     "max_dd": 880,
+     "max_miss": 4,
+     "z": 1.57
+    },
+    "test": {
+     "races": 156,
+     "stake": 15600,
+     "ret": 15200,
+     "net": -400,
+     "roi": 97.4,
+     "hit_rate": 75.6,
+     "max_dd": 1450,
+     "max_miss": 4,
+     "z": -0.49
+    },
+    "all": {
+     "races": 467,
+     "stake": 46700,
+     "ret": 52400,
+     "net": 5700,
+     "roi": 112.2,
+     "hit_rate": 77.1,
+     "max_dd": 1450,
+     "max_miss": 4,
+     "z": 1.44
+    }
+   }
+  },
+  "verdict": "悪化",
+  "verdict_reason": "学習期間・検証期間の両方で損益が悪化",
+  "adopted": false,
+  "lesson": "17時前に絞ると学習は回収率119%だが検証期間で97%に悪化。時間帯軸は不安定で打ち止め。次は他艇側の条件か複勝以外の買い目を試す"
  }
 ]
