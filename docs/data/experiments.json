@@ -2599,5 +2599,231 @@
   "verdict_reason": "学習期間・検証期間の両方で損益が悪化",
   "adopted": false,
   "lesson": "17時前に絞ると学習は回収率119%だが検証期間で97%に悪化。時間帯軸は不安定で打ち止め。次は他艇側の条件か複勝以外の買い目を試す"
+ },
+ {
+  "id": 24,
+  "time": 1797638852,
+  "title": "風速上限を5mに緩める",
+  "hypothesis": "風速4mまでを5mに広げ母数を増やせるか。風3〜4mは今回の記録で弱いが母数確認",
+  "base": {
+   "strat": "in_plus",
+   "params": {
+    "tenji": 2,
+    "motor": 35,
+    "wind": 4,
+    "kind": "fuku",
+    "f_venue": "in_strong",
+    "f_cls1": "B1",
+    "f_type": "no_final"
+   }
+  },
+  "variant": {
+   "strat": "in_plus",
+   "params": {
+    "tenji": 2,
+    "motor": 35,
+    "wind": 5,
+    "kind": "fuku",
+    "f_venue": "in_strong",
+    "f_cls1": "B1",
+    "f_type": "no_final"
+   }
+  },
+  "base_desc": "条件が重なった1号艇（tenji=2 motor=35 wind=4 kind=fuku／イン強い場・1号艇B1・準優・優勝戦以外）",
+  "variant_desc": "条件が重なった1号艇（tenji=2 motor=35 wind=5 kind=fuku／イン強い場・1号艇B1・準優・優勝戦以外）",
+  "window": [
+   "2025-12-19",
+   "2026-12-18"
+  ],
+  "split": "2026-08-31",
+  "result": {
+   "base": {
+    "train": {
+     "races": 452,
+     "stake": 45200,
+     "ret": 51350,
+     "net": 6150,
+     "roi": 113.6,
+     "hit_rate": 75.7,
+     "max_dd": 1130,
+     "max_miss": 3,
+     "z": 1.54
+    },
+    "test": {
+     "races": 222,
+     "stake": 22200,
+     "ret": 22770,
+     "net": 570,
+     "roi": 102.6,
+     "hit_rate": 77.0,
+     "max_dd": 950,
+     "max_miss": 3,
+     "z": 0.54
+    },
+    "all": {
+     "races": 674,
+     "stake": 67400,
+     "ret": 74120,
+     "net": 6720,
+     "roi": 110.0,
+     "hit_rate": 76.1,
+     "max_dd": 1130,
+     "max_miss": 3,
+     "z": 1.63
+    }
+   },
+   "variant": {
+    "train": {
+     "races": 503,
+     "stake": 50300,
+     "ret": 55610,
+     "net": 5310,
+     "roi": 110.6,
+     "hit_rate": 74.4,
+     "max_dd": 1280,
+     "max_miss": 4,
+     "z": 1.32
+    },
+    "test": {
+     "races": 236,
+     "stake": 23600,
+     "ret": 24460,
+     "net": 860,
+     "roi": 103.6,
+     "hit_rate": 78.0,
+     "max_dd": 810,
+     "max_miss": 3,
+     "z": 0.81
+    },
+    "all": {
+     "races": 739,
+     "stake": 73900,
+     "ret": 80070,
+     "net": 6170,
+     "roi": 108.3,
+     "hit_rate": 75.5,
+     "max_dd": 1280,
+     "max_miss": 4,
+     "z": 1.48
+    }
+   }
+  },
+  "verdict": "判定保留",
+  "verdict_reason": "片方の期間だけ改善（過去への合わせ込みの可能性）",
+  "adopted": false,
+  "lesson": "風速5mに緩めると母数は+10%だが学習は悪化・検証のみ微改善で判定保留。風速軸は4mのままが無難。次は他艇側（2号艇の弱さ）の条件を試す"
+ },
+ {
+  "id": 25,
+  "time": 1797638856,
+  "title": "風速上限を2mに絞る",
+  "hypothesis": "3〜4mの回収率が低い。2m以下に絞ると質が上がるか",
+  "base": {
+   "strat": "in_plus",
+   "params": {
+    "tenji": 2,
+    "motor": 35,
+    "wind": 4,
+    "kind": "fuku",
+    "f_venue": "in_strong",
+    "f_cls1": "B1",
+    "f_type": "no_final"
+   }
+  },
+  "variant": {
+   "strat": "in_plus",
+   "params": {
+    "tenji": 2,
+    "motor": 35,
+    "wind": 2,
+    "kind": "fuku",
+    "f_venue": "in_strong",
+    "f_cls1": "B1",
+    "f_type": "no_final"
+   }
+  },
+  "base_desc": "条件が重なった1号艇（tenji=2 motor=35 wind=4 kind=fuku／イン強い場・1号艇B1・準優・優勝戦以外）",
+  "variant_desc": "条件が重なった1号艇（tenji=2 motor=35 wind=2 kind=fuku／イン強い場・1号艇B1・準優・優勝戦以外）",
+  "window": [
+   "2025-12-19",
+   "2026-12-18"
+  ],
+  "split": "2026-08-31",
+  "result": {
+   "base": {
+    "train": {
+     "races": 452,
+     "stake": 45200,
+     "ret": 51350,
+     "net": 6150,
+     "roi": 113.6,
+     "hit_rate": 75.7,
+     "max_dd": 1130,
+     "max_miss": 3,
+     "z": 1.54
+    },
+    "test": {
+     "races": 222,
+     "stake": 22200,
+     "ret": 22770,
+     "net": 570,
+     "roi": 102.6,
+     "hit_rate": 77.0,
+     "max_dd": 950,
+     "max_miss": 3,
+     "z": 0.54
+    },
+    "all": {
+     "races": 674,
+     "stake": 67400,
+     "ret": 74120,
+     "net": 6720,
+     "roi": 110.0,
+     "hit_rate": 76.1,
+     "max_dd": 1130,
+     "max_miss": 3,
+     "z": 1.63
+    }
+   },
+   "variant": {
+    "train": {
+     "races": 241,
+     "stake": 24100,
+     "ret": 28950,
+     "net": 4850,
+     "roi": 120.1,
+     "hit_rate": 75.1,
+     "max_dd": 690,
+     "max_miss": 3,
+     "z": 1.26
+    },
+    "test": {
+     "races": 138,
+     "stake": 13800,
+     "ret": 14450,
+     "net": 650,
+     "roi": 104.7,
+     "hit_rate": 79.7,
+     "max_dd": 490,
+     "max_miss": 3,
+     "z": 0.87
+    },
+    "all": {
+     "races": 379,
+     "stake": 37900,
+     "ret": 43400,
+     "net": 5500,
+     "roi": 114.5,
+     "hit_rate": 76.8,
+     "max_dd": 690,
+     "max_miss": 3,
+     "z": 1.41
+    }
+   }
+  },
+  "verdict": "判定保留",
+  "verdict_reason": "片方の期間だけ改善（過去への合わせ込みの可能性）",
+  "adopted": false,
+  "lesson": "風速2m以下は両期間で回収率は上がるが母数が約半減し損益は学習で悪化、判定保留。風速軸は打ち止め。次は他艇側の条件を試す"
  }
 ]
