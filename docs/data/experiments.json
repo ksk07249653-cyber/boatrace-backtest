@@ -2825,5 +2825,233 @@
   "verdict_reason": "片方の期間だけ改善（過去への合わせ込みの可能性）",
   "adopted": false,
   "lesson": "風速2m以下は両期間で回収率は上がるが母数が約半減し損益は学習で悪化、判定保留。風速軸は打ち止め。次は他艇側の条件を試す"
+ },
+ {
+  "id": 26,
+  "time": 1797725260,
+  "title": "相手の弱さ(\"f_rival2\":5.5)",
+  "hypothesis": "他艇側が弱いレースに絞れば1号艇の複勝が安定するか（先読みなしの番組表情報 nw）",
+  "base": {
+   "strat": "in_plus",
+   "params": {
+    "tenji": 2,
+    "motor": 35,
+    "wind": 4,
+    "kind": "fuku",
+    "f_venue": "in_strong",
+    "f_cls1": "B1",
+    "f_type": "no_final"
+   }
+  },
+  "variant": {
+   "strat": "in_plus",
+   "params": {
+    "tenji": 2,
+    "motor": 35,
+    "wind": 4,
+    "kind": "fuku",
+    "f_venue": "in_strong",
+    "f_cls1": "B1",
+    "f_rival2": 5.5,
+    "f_type": "no_final"
+   }
+  },
+  "base_desc": "条件が重なった1号艇（tenji=2 motor=35 wind=4 kind=fuku／イン強い場・1号艇B1・準優・優勝戦以外）",
+  "variant_desc": "条件が重なった1号艇（tenji=2 motor=35 wind=4 kind=fuku／イン強い場・1号艇B1・f_rival2=5.5・準優・優勝戦以外）",
+  "window": [
+   "2025-12-20",
+   "2026-12-19"
+  ],
+  "split": "2026-09-01",
+  "result": {
+   "base": {
+    "train": {
+     "races": 455,
+     "stake": 45500,
+     "ret": 51560,
+     "net": 6060,
+     "roi": 113.3,
+     "hit_rate": 75.6,
+     "max_dd": 1130,
+     "max_miss": 3,
+     "z": 1.52
+    },
+    "test": {
+     "races": 220,
+     "stake": 22000,
+     "ret": 22680,
+     "net": 680,
+     "roi": 103.1,
+     "hit_rate": 77.3,
+     "max_dd": 950,
+     "max_miss": 3,
+     "z": 0.65
+    },
+    "all": {
+     "races": 675,
+     "stake": 67500,
+     "ret": 74240,
+     "net": 6740,
+     "roi": 110.0,
+     "hit_rate": 76.1,
+     "max_dd": 1130,
+     "max_miss": 3,
+     "z": 1.63
+    }
+   },
+   "variant": {
+    "train": {
+     "races": 284,
+     "stake": 28400,
+     "ret": 28370,
+     "net": -30,
+     "roi": 99.9,
+     "hit_rate": 74.3,
+     "max_dd": 1500,
+     "max_miss": 4,
+     "z": -0.03
+    },
+    "test": {
+     "races": 142,
+     "stake": 14200,
+     "ret": 14640,
+     "net": 440,
+     "roi": 103.1,
+     "hit_rate": 76.8,
+     "max_dd": 930,
+     "max_miss": 3,
+     "z": 0.5
+    },
+    "all": {
+     "races": 426,
+     "stake": 42600,
+     "ret": 43010,
+     "net": 410,
+     "roi": 101.0,
+     "hit_rate": 75.1,
+     "max_dd": 1500,
+     "max_miss": 4,
+     "z": 0.28
+    }
+   }
+  },
+  "verdict": "悪化",
+  "verdict_reason": "学習期間・検証期間の両方で損益が悪化",
+  "adopted": false,
+  "lesson": "2号艇の全国勝率5.5以下に絞ると母数が6割に減り両期間で損益悪化。2号艇単独の弱さは効かない。次は複勝以外の買い目(券種)変更を試す"
+ },
+ {
+  "id": 27,
+  "time": 1797725265,
+  "title": "相手の弱さ(\"f_rivmax\":6.5)",
+  "hypothesis": "他艇側が弱いレースに絞れば1号艇の複勝が安定するか（先読みなしの番組表情報 nw）",
+  "base": {
+   "strat": "in_plus",
+   "params": {
+    "tenji": 2,
+    "motor": 35,
+    "wind": 4,
+    "kind": "fuku",
+    "f_venue": "in_strong",
+    "f_cls1": "B1",
+    "f_type": "no_final"
+   }
+  },
+  "variant": {
+   "strat": "in_plus",
+   "params": {
+    "tenji": 2,
+    "motor": 35,
+    "wind": 4,
+    "kind": "fuku",
+    "f_venue": "in_strong",
+    "f_cls1": "B1",
+    "f_rivmax": 6.5,
+    "f_type": "no_final"
+   }
+  },
+  "base_desc": "条件が重なった1号艇（tenji=2 motor=35 wind=4 kind=fuku／イン強い場・1号艇B1・準優・優勝戦以外）",
+  "variant_desc": "条件が重なった1号艇（tenji=2 motor=35 wind=4 kind=fuku／イン強い場・1号艇B1・f_rivmax=6.5・準優・優勝戦以外）",
+  "window": [
+   "2025-12-20",
+   "2026-12-19"
+  ],
+  "split": "2026-09-01",
+  "result": {
+   "base": {
+    "train": {
+     "races": 455,
+     "stake": 45500,
+     "ret": 51560,
+     "net": 6060,
+     "roi": 113.3,
+     "hit_rate": 75.6,
+     "max_dd": 1130,
+     "max_miss": 3,
+     "z": 1.52
+    },
+    "test": {
+     "races": 220,
+     "stake": 22000,
+     "ret": 22680,
+     "net": 680,
+     "roi": 103.1,
+     "hit_rate": 77.3,
+     "max_dd": 950,
+     "max_miss": 3,
+     "z": 0.65
+    },
+    "all": {
+     "races": 675,
+     "stake": 67500,
+     "ret": 74240,
+     "net": 6740,
+     "roi": 110.0,
+     "hit_rate": 76.1,
+     "max_dd": 1130,
+     "max_miss": 3,
+     "z": 1.63
+    }
+   },
+   "variant": {
+    "train": {
+     "races": 257,
+     "stake": 25700,
+     "ret": 26410,
+     "net": 710,
+     "roi": 102.8,
+     "hit_rate": 75.9,
+     "max_dd": 810,
+     "max_miss": 4,
+     "z": 0.57
+    },
+    "test": {
+     "races": 125,
+     "stake": 12500,
+     "ret": 13330,
+     "net": 830,
+     "roi": 106.6,
+     "hit_rate": 81.6,
+     "max_dd": 800,
+     "max_miss": 2,
+     "z": 1.08
+    },
+    "all": {
+     "races": 382,
+     "stake": 38200,
+     "ret": 39740,
+     "net": 1540,
+     "roi": 104.0,
+     "hit_rate": 77.7,
+     "max_dd": 810,
+     "max_miss": 4,
+     "z": 1.05
+    }
+   }
+  },
+  "verdict": "判定保留",
+  "verdict_reason": "片方の期間だけ改善（過去への合わせ込みの可能性）",
+  "adopted": false,
+  "lesson": "他艇の最大勝率6.5以下は検証のみ改善で判定保留。母数が半分強に減る。基準を変えて再検証の余地は小さい。他艇側の軸は打ち止め、次は券種変更"
  }
 ]

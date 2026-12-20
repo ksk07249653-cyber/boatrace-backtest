@@ -65,7 +65,17 @@ def f_motor(view, hist, x):
     return view["b"][0]["m2"] >= float(x)
 
 
-FILTERS = {"f_venue": f_venue, "f_type": f_type, "f_time": f_time, "f_wind": f_wind,
+def f_rival2(view, hist, x):
+    """2号艇の全国勝率が X 以下（相手が弱いときだけ）。"""
+    return view["b"][1]["nw"] <= float(x)
+
+
+def f_rivmax(view, hist, x):
+    """2〜6号艇の最大の全国勝率が X 以下（強い相手がいないときだけ）。"""
+    return max(b["nw"] for b in view["b"][1:]) <= float(x)
+
+
+FILTERS = {"f_rival2": f_rival2, "f_rivmax": f_rivmax, "f_venue": f_venue, "f_type": f_type, "f_time": f_time, "f_wind": f_wind,
            "f_tenji": f_tenji, "f_cls1": f_cls1, "f_motor": f_motor}
 
 
