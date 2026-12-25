@@ -3,7 +3,7 @@
   f_venue : "in_strong" = 1号艇の1着率が高い場（前日までの1年間で 58% 以上）
             "in_weak"   = 1号艇の1着率が低い場（50% 未満）
             "in_mid"    = 1号艇の1着率がやや高い以上の場（54% 以上）
-  f_type  : "yosen" 予選 / "ippan" 一般戦 / "final" 準優勝戦・優勝戦 / "special" 特選・選抜など / "no_final" 準優・優勝戦以外
+  f_type  : "yosen" 予選 / "ippan" 一般戦 / "final" 準優勝戦・優勝戦 / "special" 特選・選抜など / "no_yosen" 予選・準優・優勝戦以外 / "no_final" 準優・優勝戦以外
   f_time  : "day" 締切17時前 / "night" 17時以降（ナイター）/ "morning" 12時前
   f_wind  : 整数N。風速 N m 以下のときだけ（直前情報）
   f_tenji : 整数N。1号艇の展示タイムが6艇中 N 位以内のときだけ（直前情報）
@@ -37,6 +37,8 @@ def f_venue(view, hist, value):
 
 def f_type(view, hist, value):
     k = race_kind(view["type"])
+    if value == "no_yosen":
+        return k not in ("final", "yosen")
     return k != "final" if value == "no_final" else k == value
 
 

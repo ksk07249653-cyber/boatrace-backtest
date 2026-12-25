@@ -3960,5 +3960,231 @@
   "verdict_reason": "学習期間・検証期間の両方で損益が悪化",
   "adopted": false,
   "lesson": "f_motor=40の併用は母数が半減し検証で94.3%に悪化。モーター軸はmotor=35のまま。次は尼崎など場の個別除外を試す"
+ },
+ {
+  "id": 36,
+  "time": 1798157257,
+  "title": "予選を除く(f_type=no_yosen)",
+  "hypothesis": "予選の回収率76%が一般戦112%・特選127%より低い。予選を避ければ改善するか",
+  "base": {
+   "strat": "in_plus",
+   "params": {
+    "tenji": 2,
+    "motor": 35,
+    "wind": 4,
+    "kind": "fuku",
+    "f_venue": "in_strong",
+    "f_cls1": "B1",
+    "f_type": "no_final"
+   }
+  },
+  "variant": {
+   "strat": "in_plus",
+   "params": {
+    "tenji": 2,
+    "motor": 35,
+    "wind": 4,
+    "kind": "fuku",
+    "f_venue": "in_strong",
+    "f_cls1": "B1",
+    "f_type": "no_yosen"
+   }
+  },
+  "base_desc": "条件が重なった1号艇（tenji=2 motor=35 wind=4 kind=fuku／イン強い場・1号艇B1・準優・優勝戦以外）",
+  "variant_desc": "条件が重なった1号艇（tenji=2 motor=35 wind=4 kind=fuku／イン強い場・1号艇B1・f_type=no_yosen）",
+  "window": [
+   "2025-12-25",
+   "2026-12-24"
+  ],
+  "split": "2026-09-06",
+  "result": {
+   "base": {
+    "train": {
+     "races": 460,
+     "stake": 46000,
+     "ret": 51840,
+     "net": 5840,
+     "roi": 112.7,
+     "hit_rate": 75.2,
+     "max_dd": 1130,
+     "max_miss": 3,
+     "z": 1.46
+    },
+    "test": {
+     "races": 214,
+     "stake": 21400,
+     "ret": 22080,
+     "net": 680,
+     "roi": 103.2,
+     "hit_rate": 76.6,
+     "max_dd": 950,
+     "max_miss": 3,
+     "z": 0.64
+    },
+    "all": {
+     "races": 674,
+     "stake": 67400,
+     "ret": 73920,
+     "net": 6520,
+     "roi": 109.7,
+     "hit_rate": 75.7,
+     "max_dd": 1130,
+     "max_miss": 3,
+     "z": 1.58
+    }
+   },
+   "variant": {
+    "train": {
+     "races": 181,
+     "stake": 18100,
+     "ret": 19260,
+     "net": 1160,
+     "roi": 106.4,
+     "hit_rate": 80.7,
+     "max_dd": 600,
+     "max_miss": 4,
+     "z": 1.23
+    },
+    "test": {
+     "races": 82,
+     "stake": 8200,
+     "ret": 9210,
+     "net": 1010,
+     "roi": 112.3,
+     "hit_rate": 80.5,
+     "max_dd": 320,
+     "max_miss": 2,
+     "z": 1.36
+    },
+    "all": {
+     "races": 263,
+     "stake": 26300,
+     "ret": 28470,
+     "net": 2170,
+     "roi": 108.3,
+     "hit_rate": 80.6,
+     "max_dd": 600,
+     "max_miss": 4,
+     "z": 1.81
+    }
+   }
+  },
+  "verdict": "判定保留",
+  "verdict_reason": "片方の期間だけ改善（過去への合わせ込みの可能性）",
+  "adopted": false,
+  "lesson": "予選除外は学習で悪化(112.7→106.4%)、検証のみ改善(103→112%)で判定保留。母数が181R/82Rに減り合わせ込みの疑い。次は別券種(2連複)か尼崎の個別除外を試す"
+ },
+ {
+  "id": 37,
+  "time": 1798157266,
+  "title": "券種を単勝に変更",
+  "hypothesis": "複勝は払戻が低く控除の影響が大きい。単勝なら的中時の配当で上回るか",
+  "base": {
+   "strat": "in_plus",
+   "params": {
+    "tenji": 2,
+    "motor": 35,
+    "wind": 4,
+    "kind": "fuku",
+    "f_venue": "in_strong",
+    "f_cls1": "B1",
+    "f_type": "no_final"
+   }
+  },
+  "variant": {
+   "strat": "in_plus",
+   "params": {
+    "tenji": 2,
+    "motor": 35,
+    "wind": 4,
+    "kind": "tan",
+    "f_venue": "in_strong",
+    "f_cls1": "B1",
+    "f_type": "no_final"
+   }
+  },
+  "base_desc": "条件が重なった1号艇（tenji=2 motor=35 wind=4 kind=fuku／イン強い場・1号艇B1・準優・優勝戦以外）",
+  "variant_desc": "条件が重なった1号艇（tenji=2 motor=35 wind=4 kind=tan／イン強い場・1号艇B1・準優・優勝戦以外）",
+  "window": [
+   "2025-12-25",
+   "2026-12-24"
+  ],
+  "split": "2026-09-06",
+  "result": {
+   "base": {
+    "train": {
+     "races": 460,
+     "stake": 46000,
+     "ret": 51840,
+     "net": 5840,
+     "roi": 112.7,
+     "hit_rate": 75.2,
+     "max_dd": 1130,
+     "max_miss": 3,
+     "z": 1.46
+    },
+    "test": {
+     "races": 214,
+     "stake": 21400,
+     "ret": 22080,
+     "net": 680,
+     "roi": 103.2,
+     "hit_rate": 76.6,
+     "max_dd": 950,
+     "max_miss": 3,
+     "z": 0.64
+    },
+    "all": {
+     "races": 674,
+     "stake": 67400,
+     "ret": 73920,
+     "net": 6520,
+     "roi": 109.7,
+     "hit_rate": 75.7,
+     "max_dd": 1130,
+     "max_miss": 3,
+     "z": 1.58
+    }
+   },
+   "variant": {
+    "train": {
+     "races": 460,
+     "stake": 46000,
+     "ret": 46090,
+     "net": 90,
+     "roi": 100.2,
+     "hit_rate": 54.6,
+     "max_dd": 1740,
+     "max_miss": 7,
+     "z": 0.04
+    },
+    "test": {
+     "races": 214,
+     "stake": 21400,
+     "ret": 23610,
+     "net": 2210,
+     "roi": 110.3,
+     "hit_rate": 63.1,
+     "max_dd": 850,
+     "max_miss": 4,
+     "z": 1.49
+    },
+    "all": {
+     "races": 674,
+     "stake": 67400,
+     "ret": 69700,
+     "net": 2300,
+     "roi": 103.4,
+     "hit_rate": 57.3,
+     "max_dd": 2380,
+     "max_miss": 7,
+     "z": 0.82
+    }
+   }
+  },
+  "verdict": "判定保留",
+  "verdict_reason": "片方の期間だけ改善（過去への合わせ込みの可能性）",
+  "adopted": false,
+  "lesson": "単勝は学習100.2%(悪化)・検証110.3%(改善)で判定保留。分散が大きく複勝のまま。次は尼崎の個別除外か2連複を試す"
  }
 ]
