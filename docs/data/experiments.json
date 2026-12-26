@@ -4186,5 +4186,118 @@
   "verdict_reason": "片方の期間だけ改善（過去への合わせ込みの可能性）",
   "adopted": false,
   "lesson": "単勝は学習100.2%(悪化)・検証110.3%(改善)で判定保留。分散が大きく複勝のまま。次は尼崎の個別除外か2連複を試す"
+ },
+ {
+  "id": 38,
+  "time": 1798243649,
+  "title": "場基準をin_midに緩める",
+  "hypothesis": "in_strong(58%以上)は母数が少ない。54%以上に緩めて母数を増やしても回収率が保てるか",
+  "base": {
+   "strat": "in_plus",
+   "params": {
+    "tenji": 2,
+    "motor": 35,
+    "wind": 4,
+    "kind": "fuku",
+    "f_venue": "in_strong",
+    "f_cls1": "B1",
+    "f_type": "no_final"
+   }
+  },
+  "variant": {
+   "strat": "in_plus",
+   "params": {
+    "tenji": 2,
+    "motor": 35,
+    "wind": 4,
+    "kind": "fuku",
+    "f_venue": "in_mid",
+    "f_cls1": "B1",
+    "f_type": "no_final"
+   }
+  },
+  "base_desc": "条件が重なった1号艇（tenji=2 motor=35 wind=4 kind=fuku／イン強い場・1号艇B1・準優・優勝戦以外）",
+  "variant_desc": "条件が重なった1号艇（tenji=2 motor=35 wind=4 kind=fuku／f_venue=in_mid・1号艇B1・準優・優勝戦以外）",
+  "window": [
+   "2025-12-26",
+   "2026-12-25"
+  ],
+  "split": "2026-09-07",
+  "result": {
+   "base": {
+    "train": {
+     "races": 459,
+     "stake": 45900,
+     "ret": 51660,
+     "net": 5760,
+     "roi": 112.5,
+     "hit_rate": 75.2,
+     "max_dd": 1130,
+     "max_miss": 3,
+     "z": 1.44
+    },
+    "test": {
+     "races": 220,
+     "stake": 22000,
+     "ret": 22650,
+     "net": 650,
+     "roi": 103.0,
+     "hit_rate": 76.8,
+     "max_dd": 950,
+     "max_miss": 3,
+     "z": 0.61
+    },
+    "all": {
+     "races": 679,
+     "stake": 67900,
+     "ret": 74310,
+     "net": 6410,
+     "roi": 109.4,
+     "hit_rate": 75.7,
+     "max_dd": 1130,
+     "max_miss": 3,
+     "z": 1.55
+    }
+   },
+   "variant": {
+    "train": {
+     "races": 1440,
+     "stake": 144000,
+     "ret": 151400,
+     "net": 7400,
+     "roi": 105.1,
+     "hit_rate": 70.2,
+     "max_dd": 2330,
+     "max_miss": 5,
+     "z": 1.48
+    },
+    "test": {
+     "races": 671,
+     "stake": 67100,
+     "ret": 68360,
+     "net": 1260,
+     "roi": 101.9,
+     "hit_rate": 73.8,
+     "max_dd": 1720,
+     "max_miss": 4,
+     "z": 0.62
+    },
+    "all": {
+     "races": 2111,
+     "stake": 211100,
+     "ret": 219760,
+     "net": 8660,
+     "roi": 104.1,
+     "hit_rate": 71.3,
+     "max_dd": 2540,
+     "max_miss": 5,
+     "z": 1.6
+    }
+   }
+  },
+  "verdict": "改善",
+  "verdict_reason": "学習期間・検証期間の両方で損益が改善",
+  "adopted": true,
+  "lesson": "場基準in_midは学習105.1%・検証101.9%で両期間改善、母数3倍(1440R/671R)。ただしzは1.5前後で合格基準次第。次は尼崎の個別除外や2連複を試す"
  }
 ]
