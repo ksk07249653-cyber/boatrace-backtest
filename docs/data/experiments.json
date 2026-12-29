@@ -4754,5 +4754,231 @@
   "verdict_reason": "片方の期間だけ改善（過去への合わせ込みの可能性）",
   "adopted": false,
   "lesson": "2号艇勝率5.5以下は学習悪化・検証のみ改善で判定保留。母数も半減し合わせ込みの疑い。取り入れない。次は別券種か場の個別除外"
+ },
+ {
+  "id": 43,
+  "time": 1798502858,
+  "title": "予選を除外(no_yosen)",
+  "hypothesis": "analyzeで予選の回収率78.6%が低い。予選・準優・優勝戦以外に絞って改善するか",
+  "base": {
+   "strat": "in_plus",
+   "params": {
+    "tenji": 2,
+    "motor": 35,
+    "wind": 4,
+    "kind": "fuku",
+    "f_venue": "in_mid",
+    "f_cls1": "B1",
+    "f_type": "no_final"
+   }
+  },
+  "variant": {
+   "strat": "in_plus",
+   "params": {
+    "tenji": 2,
+    "motor": 35,
+    "wind": 4,
+    "kind": "fuku",
+    "f_venue": "in_mid",
+    "f_cls1": "B1",
+    "f_type": "no_yosen"
+   }
+  },
+  "base_desc": "条件が重なった1号艇（tenji=2 motor=35 wind=4 kind=fuku／f_venue=in_mid・1号艇B1・準優・優勝戦以外）",
+  "variant_desc": "条件が重なった1号艇（tenji=2 motor=35 wind=4 kind=fuku／f_venue=in_mid・1号艇B1・f_type=no_yosen）",
+  "window": [
+   "2025-12-29",
+   "2026-12-28"
+  ],
+  "split": "2026-09-10",
+  "result": {
+   "base": {
+    "train": {
+     "races": 1441,
+     "stake": 144100,
+     "ret": 151600,
+     "net": 7500,
+     "roi": 105.2,
+     "hit_rate": 70.2,
+     "max_dd": 2330,
+     "max_miss": 5,
+     "z": 1.49
+    },
+    "test": {
+     "races": 672,
+     "stake": 67200,
+     "ret": 67950,
+     "net": 750,
+     "roi": 101.1,
+     "hit_rate": 73.4,
+     "max_dd": 1720,
+     "max_miss": 4,
+     "z": 0.37
+    },
+    "all": {
+     "races": 2113,
+     "stake": 211300,
+     "ret": 219550,
+     "net": 8250,
+     "roi": 103.9,
+     "hit_rate": 71.2,
+     "max_dd": 2540,
+     "max_miss": 5,
+     "z": 1.52
+    }
+   },
+   "variant": {
+    "train": {
+     "races": 519,
+     "stake": 51900,
+     "ret": 53990,
+     "net": 2090,
+     "roi": 104.0,
+     "hit_rate": 74.6,
+     "max_dd": 1970,
+     "max_miss": 4,
+     "z": 1.1
+    },
+    "test": {
+     "races": 247,
+     "stake": 24700,
+     "ret": 25330,
+     "net": 630,
+     "roi": 102.6,
+     "hit_rate": 75.3,
+     "max_dd": 820,
+     "max_miss": 3,
+     "z": 0.54
+    },
+    "all": {
+     "races": 766,
+     "stake": 76600,
+     "ret": 79320,
+     "net": 2720,
+     "roi": 103.6,
+     "hit_rate": 74.8,
+     "max_dd": 1970,
+     "max_miss": 4,
+     "z": 1.22
+    }
+   }
+  },
+  "verdict": "悪化",
+  "verdict_reason": "学習期間・検証期間の両方で損益が悪化",
+  "adopted": false,
+  "lesson": "予選除外は学習・検証とも悪化。予選自体を外すのではなく別の絞り込みが必要。次は別軸(昼帯など)を試す"
+ },
+ {
+  "id": 44,
+  "time": 1798502863,
+  "title": "風上限4→2(無風寄り)",
+  "hypothesis": "風3〜4mの回収率70.8%が低い。風上限を2にして改善するか",
+  "base": {
+   "strat": "in_plus",
+   "params": {
+    "tenji": 2,
+    "motor": 35,
+    "wind": 4,
+    "kind": "fuku",
+    "f_venue": "in_mid",
+    "f_cls1": "B1",
+    "f_type": "no_final"
+   }
+  },
+  "variant": {
+   "strat": "in_plus",
+   "params": {
+    "tenji": 2,
+    "motor": 35,
+    "wind": 2,
+    "kind": "fuku",
+    "f_venue": "in_mid",
+    "f_cls1": "B1",
+    "f_type": "no_final"
+   }
+  },
+  "base_desc": "条件が重なった1号艇（tenji=2 motor=35 wind=4 kind=fuku／f_venue=in_mid・1号艇B1・準優・優勝戦以外）",
+  "variant_desc": "条件が重なった1号艇（tenji=2 motor=35 wind=2 kind=fuku／f_venue=in_mid・1号艇B1・準優・優勝戦以外）",
+  "window": [
+   "2025-12-29",
+   "2026-12-28"
+  ],
+  "split": "2026-09-10",
+  "result": {
+   "base": {
+    "train": {
+     "races": 1441,
+     "stake": 144100,
+     "ret": 151600,
+     "net": 7500,
+     "roi": 105.2,
+     "hit_rate": 70.2,
+     "max_dd": 2330,
+     "max_miss": 5,
+     "z": 1.49
+    },
+    "test": {
+     "races": 672,
+     "stake": 67200,
+     "ret": 67950,
+     "net": 750,
+     "roi": 101.1,
+     "hit_rate": 73.4,
+     "max_dd": 1720,
+     "max_miss": 4,
+     "z": 0.37
+    },
+    "all": {
+     "races": 2113,
+     "stake": 211300,
+     "ret": 219550,
+     "net": 8250,
+     "roi": 103.9,
+     "hit_rate": 71.2,
+     "max_dd": 2540,
+     "max_miss": 5,
+     "z": 1.52
+    }
+   },
+   "variant": {
+    "train": {
+     "races": 811,
+     "stake": 81100,
+     "ret": 88700,
+     "net": 7600,
+     "roi": 109.4,
+     "hit_rate": 71.6,
+     "max_dd": 1000,
+     "max_miss": 4,
+     "z": 1.68
+    },
+    "test": {
+     "races": 478,
+     "stake": 47800,
+     "ret": 50070,
+     "net": 2270,
+     "roi": 104.7,
+     "hit_rate": 75.7,
+     "max_dd": 1060,
+     "max_miss": 4,
+     "z": 1.35
+    },
+    "all": {
+     "races": 1289,
+     "stake": 128900,
+     "ret": 138770,
+     "net": 9870,
+     "roi": 107.7,
+     "hit_rate": 73.2,
+     "max_dd": 1340,
+     "max_miss": 4,
+     "z": 2.04
+    }
+   }
+  },
+  "verdict": "改善",
+  "verdict_reason": "学習期間・検証期間の両方で損益が改善",
+  "adopted": true,
+  "lesson": "風上限2に絞ると学習109.4%・検証104.7%で両期間改善。grid に wind=2 を追加して採用。次は wind=2 と他条件の組合せ"
  }
 ]
