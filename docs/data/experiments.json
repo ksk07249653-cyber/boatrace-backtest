@@ -4980,5 +4980,232 @@
   "verdict_reason": "学習期間・検証期間の両方で損益が改善",
   "adopted": true,
   "lesson": "風上限2に絞ると学習109.4%・検証104.7%で両期間改善。grid に wind=2 を追加して採用。次は wind=2 と他条件の組合せ"
+ },
+ {
+  "id": 45,
+  "time": 1798589243,
+  "title": "ナイター除外でなく昼間のみ(f_time=day)",
+  "hypothesis": "昼帯の回収率が79.6%と低く、ナイター・夕方は100%超。day(17時前)は昼を含むため逆。night のみで効果を見る",
+  "base": {
+   "strat": "in_plus",
+   "params": {
+    "tenji": 2,
+    "motor": 35,
+    "wind": 2,
+    "kind": "fuku",
+    "f_venue": "in_mid",
+    "f_cls1": "B1",
+    "f_type": "no_final"
+   }
+  },
+  "variant": {
+   "strat": "in_plus",
+   "params": {
+    "tenji": 2,
+    "motor": 35,
+    "wind": 2,
+    "kind": "fuku",
+    "f_venue": "in_mid",
+    "f_cls1": "B1",
+    "f_type": "no_final",
+    "f_time": "night"
+   }
+  },
+  "base_desc": "条件が重なった1号艇（tenji=2 motor=35 wind=2 kind=fuku／f_venue=in_mid・1号艇B1・準優・優勝戦以外）",
+  "variant_desc": "条件が重なった1号艇（tenji=2 motor=35 wind=2 kind=fuku／f_venue=in_mid・1号艇B1・準優・優勝戦以外・ナイター）",
+  "window": [
+   "2025-12-30",
+   "2026-12-29"
+  ],
+  "split": "2026-09-11",
+  "result": {
+   "base": {
+    "train": {
+     "races": 807,
+     "stake": 80700,
+     "ret": 87320,
+     "net": 6620,
+     "roi": 108.2,
+     "hit_rate": 71.6,
+     "max_dd": 1000,
+     "max_miss": 4,
+     "z": 1.5
+    },
+    "test": {
+     "races": 487,
+     "stake": 48700,
+     "ret": 51040,
+     "net": 2340,
+     "roi": 104.8,
+     "hit_rate": 76.0,
+     "max_dd": 1060,
+     "max_miss": 4,
+     "z": 1.38
+    },
+    "all": {
+     "races": 1294,
+     "stake": 129400,
+     "ret": 138360,
+     "net": 8960,
+     "roi": 106.9,
+     "hit_rate": 73.3,
+     "max_dd": 1340,
+     "max_miss": 4,
+     "z": 1.9
+    }
+   },
+   "variant": {
+    "train": {
+     "races": 200,
+     "stake": 20000,
+     "ret": 19310,
+     "net": -690,
+     "roi": 96.5,
+     "hit_rate": 71.5,
+     "max_dd": 1680,
+     "max_miss": 3,
+     "z": -0.71
+    },
+    "test": {
+     "races": 86,
+     "stake": 8600,
+     "ret": 9210,
+     "net": 610,
+     "roi": 107.1,
+     "hit_rate": 80.2,
+     "max_dd": 320,
+     "max_miss": 3,
+     "z": 1.07
+    },
+    "all": {
+     "races": 286,
+     "stake": 28600,
+     "ret": 28520,
+     "net": -80,
+     "roi": 99.7,
+     "hit_rate": 74.1,
+     "max_dd": 1680,
+     "max_miss": 3,
+     "z": -0.07
+    }
+   }
+  },
+  "verdict": "悪化",
+  "verdict_reason": "学習期間・検証期間の両方で損益が悪化",
+  "adopted": false,
+  "lesson": "ナイターのみは学習で回収率96.5%に悪化、検証は微改善。母数も大幅減で損益悪化。時間帯軸は打ち止め。次は2連複対応か尼崎個別除外"
+ },
+ {
+  "id": 46,
+  "time": 1798589246,
+  "title": "モーター基準を35→40に厳格化",
+  "hypothesis": "モーターが良いほど1号艇の複勝的中が安定するのでは",
+  "base": {
+   "strat": "in_plus",
+   "params": {
+    "tenji": 2,
+    "motor": 35,
+    "wind": 2,
+    "kind": "fuku",
+    "f_venue": "in_mid",
+    "f_cls1": "B1",
+    "f_type": "no_final"
+   }
+  },
+  "variant": {
+   "strat": "in_plus",
+   "params": {
+    "tenji": 2,
+    "motor": 40,
+    "wind": 2,
+    "kind": "fuku",
+    "f_venue": "in_mid",
+    "f_cls1": "B1",
+    "f_type": "no_final"
+   }
+  },
+  "base_desc": "条件が重なった1号艇（tenji=2 motor=35 wind=2 kind=fuku／f_venue=in_mid・1号艇B1・準優・優勝戦以外）",
+  "variant_desc": "条件が重なった1号艇（tenji=2 motor=40 wind=2 kind=fuku／f_venue=in_mid・1号艇B1・準優・優勝戦以外）",
+  "window": [
+   "2025-12-30",
+   "2026-12-29"
+  ],
+  "split": "2026-09-11",
+  "result": {
+   "base": {
+    "train": {
+     "races": 807,
+     "stake": 80700,
+     "ret": 87320,
+     "net": 6620,
+     "roi": 108.2,
+     "hit_rate": 71.6,
+     "max_dd": 1000,
+     "max_miss": 4,
+     "z": 1.5
+    },
+    "test": {
+     "races": 487,
+     "stake": 48700,
+     "ret": 51040,
+     "net": 2340,
+     "roi": 104.8,
+     "hit_rate": 76.0,
+     "max_dd": 1060,
+     "max_miss": 4,
+     "z": 1.38
+    },
+    "all": {
+     "races": 1294,
+     "stake": 129400,
+     "ret": 138360,
+     "net": 8960,
+     "roi": 106.9,
+     "hit_rate": 73.3,
+     "max_dd": 1340,
+     "max_miss": 4,
+     "z": 1.9
+    }
+   },
+   "variant": {
+    "train": {
+     "races": 436,
+     "stake": 43600,
+     "ret": 48660,
+     "net": 5060,
+     "roi": 111.6,
+     "hit_rate": 74.5,
+     "max_dd": 820,
+     "max_miss": 4,
+     "z": 1.27
+    },
+    "test": {
+     "races": 254,
+     "stake": 25400,
+     "ret": 26820,
+     "net": 1420,
+     "roi": 105.6,
+     "hit_rate": 75.6,
+     "max_dd": 680,
+     "max_miss": 3,
+     "z": 1.09
+    },
+    "all": {
+     "races": 690,
+     "stake": 69000,
+     "ret": 75480,
+     "net": 6480,
+     "roi": 109.4,
+     "hit_rate": 74.9,
+     "max_dd": 820,
+     "max_miss": 4,
+     "z": 1.54
+    }
+   }
+  },
+  "verdict": "悪化",
+  "verdict_reason": "学習期間・検証期間の両方で損益が悪化",
+  "adopted": false,
+  "lesson": "motor=40は母数が半減し、両期間で損益が悪化(回収率は微増)。motor基準は35のまま。次は券種(2連複)か場の個別除外"
  }
 ]
