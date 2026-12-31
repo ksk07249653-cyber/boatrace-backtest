@@ -1,59 +1,59 @@
 {
- "updated": 1798589234,
+ "updated": 1798675630,
  "overall": {
-  "n": 76,
-  "stake": 69000,
-  "payout": 64770,
-  "net": -4230,
-  "hit_rate": 73.7,
-  "roi": 93.9,
-  "avg_hit_pay": 1157
+  "n": 79,
+  "stake": 71700,
+  "payout": 66660,
+  "net": -5040,
+  "hit_rate": 73.4,
+  "roi": 93.0,
+  "avg_hit_pay": 1149
  },
  "recent_7d": {
-  "n": 30,
-  "stake": 27000,
-  "payout": 27000,
-  "net": 0,
-  "hit_rate": 76.7,
-  "roi": 100.0,
-  "avg_hit_pay": 1174
+  "n": 33,
+  "stake": 29700,
+  "payout": 28890,
+  "net": -810,
+  "hit_rate": 75.8,
+  "roi": 97.3,
+  "avg_hit_pay": 1156
  },
  "max_miss": 3,
  "breakdown": {
   "手法": [
    {
     "group": "条件が重なった1号艇",
-    "n": 76,
-    "stake": 69000,
-    "payout": 64770,
-    "net": -4230,
-    "hit_rate": 73.7,
-    "roi": 93.9,
-    "avg_hit_pay": 1157
+    "n": 79,
+    "stake": 71700,
+    "payout": 66660,
+    "net": -5040,
+    "hit_rate": 73.4,
+    "roi": 93.0,
+    "avg_hit_pay": 1149
    }
   ],
   "券種": [
    {
     "group": "複勝",
-    "n": 76,
-    "stake": 69000,
-    "payout": 64770,
-    "net": -4230,
-    "hit_rate": 73.7,
-    "roi": 93.9,
-    "avg_hit_pay": 1157
+    "n": 79,
+    "stake": 71700,
+    "payout": 66660,
+    "net": -5040,
+    "hit_rate": 73.4,
+    "roi": 93.0,
+    "avg_hit_pay": 1149
    }
   ],
   "場": [
    {
     "group": "唐津",
-    "n": 2,
-    "stake": 1800,
-    "payout": 2520,
-    "net": 720,
+    "n": 3,
+    "stake": 2700,
+    "payout": 3510,
+    "net": 810,
     "hit_rate": 100.0,
-    "roi": 140.0,
-    "avg_hit_pay": 1260
+    "roi": 130.0,
+    "avg_hit_pay": 1170
    },
    {
     "group": "大村",
@@ -76,16 +76,6 @@
     "avg_hit_pay": 1080
    },
    {
-    "group": "下関",
-    "n": 16,
-    "stake": 14600,
-    "payout": 15220,
-    "net": 620,
-    "hit_rate": 81.2,
-    "roi": 104.2,
-    "avg_hit_pay": 1171
-   },
-   {
     "group": "徳山",
     "n": 16,
     "stake": 14400,
@@ -104,6 +94,26 @@
     "hit_rate": 100.0,
     "roi": 100.0,
     "avg_hit_pay": 900
+   },
+   {
+    "group": "丸亀",
+    "n": 1,
+    "stake": 900,
+    "payout": 900,
+    "net": 0,
+    "hit_rate": 100.0,
+    "roi": 100.0,
+    "avg_hit_pay": 900
+   },
+   {
+    "group": "下関",
+    "n": 17,
+    "stake": 15500,
+    "payout": 15220,
+    "net": -280,
+    "hit_rate": 76.5,
+    "roi": 98.2,
+    "avg_hit_pay": 1171
    },
    {
     "group": "若松",
@@ -149,25 +159,25 @@
    },
    {
     "group": "予選",
-    "n": 48,
-    "stake": 43600,
-    "payout": 36970,
-    "net": -6630,
-    "hit_rate": 72.9,
-    "roi": 84.8,
-    "avg_hit_pay": 1056
+    "n": 51,
+    "stake": 46300,
+    "payout": 38860,
+    "net": -7440,
+    "hit_rate": 72.5,
+    "roi": 83.9,
+    "avg_hit_pay": 1050
    }
   ],
   "1号艇の級別": [
    {
     "group": "B1",
-    "n": 76,
-    "stake": 69000,
-    "payout": 64770,
-    "net": -4230,
-    "hit_rate": 73.7,
-    "roi": 93.9,
-    "avg_hit_pay": 1157
+    "n": 79,
+    "stake": 71700,
+    "payout": 66660,
+    "net": -5040,
+    "hit_rate": 73.4,
+    "roi": 93.0,
+    "avg_hit_pay": 1149
    }
   ],
   "締切時刻帯": [
@@ -183,13 +193,13 @@
    },
    {
     "group": "夕方",
-    "n": 16,
-    "stake": 14500,
-    "payout": 14780,
-    "net": 280,
-    "hit_rate": 87.5,
-    "roi": 101.9,
-    "avg_hit_pay": 1056
+    "n": 18,
+    "stake": 16300,
+    "payout": 15680,
+    "net": -620,
+    "hit_rate": 83.3,
+    "roi": 96.2,
+    "avg_hit_pay": 1045
    },
    {
     "group": "午前",
@@ -203,35 +213,35 @@
    },
    {
     "group": "昼",
-    "n": 21,
-    "stake": 19100,
-    "payout": 15210,
-    "net": -3890,
-    "hit_rate": 71.4,
-    "roi": 79.6,
-    "avg_hit_pay": 1014
+    "n": 22,
+    "stake": 20000,
+    "payout": 16200,
+    "net": -3800,
+    "hit_rate": 72.7,
+    "roi": 81.0,
+    "avg_hit_pay": 1012
    }
   ],
   "勝率差": [
    {
     "group": "1号艇が下",
-    "n": 70,
-    "stake": 63600,
-    "payout": 60900,
-    "net": -2700,
-    "hit_rate": 74.3,
-    "roi": 95.8,
-    "avg_hit_pay": 1171
+    "n": 72,
+    "stake": 65400,
+    "payout": 61890,
+    "net": -3510,
+    "hit_rate": 73.6,
+    "roi": 94.6,
+    "avg_hit_pay": 1168
    },
    {
     "group": "1号艇が0〜1点上",
-    "n": 4,
-    "stake": 3600,
-    "payout": 2970,
+    "n": 5,
+    "stake": 4500,
+    "payout": 3870,
     "net": -630,
-    "hit_rate": 75.0,
-    "roi": 82.5,
-    "avg_hit_pay": 990
+    "hit_rate": 80.0,
+    "roi": 86.0,
+    "avg_hit_pay": 968
    },
    {
     "group": "1号艇が1〜2点上",
@@ -247,13 +257,13 @@
   "風速": [
    {
     "group": "無風〜2m",
-    "n": 60,
-    "stake": 54500,
-    "payout": 54510,
-    "net": 10,
-    "hit_rate": 76.7,
-    "roi": 100.0,
-    "avg_hit_pay": 1185
+    "n": 63,
+    "stake": 57200,
+    "payout": 56400,
+    "net": -800,
+    "hit_rate": 76.2,
+    "roi": 98.6,
+    "avg_hit_pay": 1175
    },
    {
     "group": "3〜4m",
@@ -289,20 +299,20 @@
    },
    {
     "group": "〜1.5倍",
-    "n": 46,
-    "stake": 41600,
-    "payout": 46690,
-    "net": 5090,
+    "n": 48,
+    "stake": 43400,
+    "payout": 48580,
+    "net": 5180,
     "hit_rate": 100.0,
-    "roi": 112.2,
-    "avg_hit_pay": 1015
+    "roi": 111.9,
+    "avg_hit_pay": 1012
    },
    {
     "group": "外れ・返還",
-    "n": 20,
-    "stake": 18300,
+    "n": 21,
+    "stake": 19200,
     "payout": 0,
-    "net": -18300,
+    "net": -19200,
     "hit_rate": 0.0,
     "roi": 0.0,
     "avg_hit_pay": 0
@@ -310,8 +320,8 @@
   ]
  },
  "findings": [
-  "購入はまだ 76 レースで、傾向を判断するには少なめ（舟券は当たり外れの振れ幅が大きいので100レース以上が目安）。",
-  "悪い点: 通算の回収率 93.9%（100%未満）。控除率25%の壁を越えられていない。"
+  "購入はまだ 79 レースで、傾向を判断するには少なめ（舟券は当たり外れの振れ幅が大きいので100レース以上が目安）。",
+  "悪い点: 通算の回収率 93.0%（100%未満）。控除率25%の壁を越えられていない。"
  ],
  "source": "main"
 }
