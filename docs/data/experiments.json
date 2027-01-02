@@ -5547,5 +5547,232 @@
   "verdict_reason": "学習期間・検証期間の両方で損益が悪化",
   "adopted": false,
   "lesson": "展示1位に限定すると回収率は上がるが母数が4割減り損益悪化。取り入れない。次は複勝オッズが低すぎるレースの除外(hist由来)"
+ },
+ {
+  "id": 50,
+  "time": 1798848440,
+  "title": "モーター基準を35→30に緩和",
+  "hypothesis": "motor=40は母数減で悪化。逆に30へ緩めて母数を増やし安定するか",
+  "base": {
+   "strat": "in_plus",
+   "params": {
+    "tenji": 2,
+    "motor": 35,
+    "wind": 2,
+    "kind": "fuku",
+    "f_venue": "in_mid",
+    "f_cls1": "B1",
+    "f_type": "no_final"
+   }
+  },
+  "variant": {
+   "strat": "in_plus",
+   "params": {
+    "tenji": 2,
+    "motor": 30,
+    "wind": 2,
+    "kind": "fuku",
+    "f_venue": "in_mid",
+    "f_cls1": "B1",
+    "f_type": "no_final"
+   }
+  },
+  "base_desc": "条件が重なった1号艇（tenji=2 motor=35 wind=2 kind=fuku／f_venue=in_mid・1号艇B1・準優・優勝戦以外）",
+  "variant_desc": "条件が重なった1号艇（tenji=2 motor=30 wind=2 kind=fuku／f_venue=in_mid・1号艇B1・準優・優勝戦以外）",
+  "window": [
+   "2026-01-02",
+   "2027-01-01"
+  ],
+  "split": "2026-09-14",
+  "result": {
+   "base": {
+    "train": {
+     "races": 818,
+     "stake": 81800,
+     "ret": 88420,
+     "net": 6620,
+     "roi": 108.1,
+     "hit_rate": 72.0,
+     "max_dd": 1170,
+     "max_miss": 4,
+     "z": 1.5
+    },
+    "test": {
+     "races": 486,
+     "stake": 48600,
+     "ret": 50790,
+     "net": 2190,
+     "roi": 104.5,
+     "hit_rate": 75.7,
+     "max_dd": 1170,
+     "max_miss": 4,
+     "z": 1.29
+    },
+    "all": {
+     "races": 1304,
+     "stake": 130400,
+     "ret": 139210,
+     "net": 8810,
+     "roi": 106.8,
+     "hit_rate": 73.4,
+     "max_dd": 1340,
+     "max_miss": 4,
+     "z": 1.87
+    }
+   },
+   "variant": {
+    "train": {
+     "races": 1279,
+     "stake": 127900,
+     "ret": 135050,
+     "net": 7150,
+     "roi": 105.6,
+     "hit_rate": 70.2,
+     "max_dd": 1900,
+     "max_miss": 4,
+     "z": 1.46
+    },
+    "test": {
+     "races": 727,
+     "stake": 72700,
+     "ret": 74770,
+     "net": 2070,
+     "roi": 102.8,
+     "hit_rate": 74.1,
+     "max_dd": 1580,
+     "max_miss": 6,
+     "z": 0.97
+    },
+    "all": {
+     "races": 2006,
+     "stake": 200600,
+     "ret": 209820,
+     "net": 9220,
+     "roi": 104.6,
+     "hit_rate": 71.6,
+     "max_dd": 2460,
+     "max_miss": 6,
+     "z": 1.73
+    }
+   }
+  },
+  "verdict": "判定保留",
+  "verdict_reason": "片方の期間だけ改善（過去への合わせ込みの可能性）",
+  "adopted": false,
+  "lesson": "motor=30に緩めると母数は増えるが検証の回収率・z値が低下し片期間のみ改善。motor基準は35のまま。motor軸は打ち止め。次は2連複の券種対応か複勝オッズ下限(hist由来)"
+ },
+ {
+  "id": 51,
+  "time": 1798848443,
+  "title": "強い相手なし(f_rivmax=7.5)",
+  "hypothesis": "2-6号艇に勝率7.5超の強者がいないレースに絞ると1号艇複勝が安定するか",
+  "base": {
+   "strat": "in_plus",
+   "params": {
+    "tenji": 2,
+    "motor": 35,
+    "wind": 2,
+    "kind": "fuku",
+    "f_venue": "in_mid",
+    "f_cls1": "B1",
+    "f_type": "no_final"
+   }
+  },
+  "variant": {
+   "strat": "in_plus",
+   "params": {
+    "tenji": 2,
+    "motor": 35,
+    "wind": 2,
+    "kind": "fuku",
+    "f_venue": "in_mid",
+    "f_cls1": "B1",
+    "f_type": "no_final",
+    "f_rivmax": 7.5
+   }
+  },
+  "base_desc": "条件が重なった1号艇（tenji=2 motor=35 wind=2 kind=fuku／f_venue=in_mid・1号艇B1・準優・優勝戦以外）",
+  "variant_desc": "条件が重なった1号艇（tenji=2 motor=35 wind=2 kind=fuku／f_venue=in_mid・1号艇B1・準優・優勝戦以外・f_rivmax=7.5）",
+  "window": [
+   "2026-01-02",
+   "2027-01-01"
+  ],
+  "split": "2026-09-14",
+  "result": {
+   "base": {
+    "train": {
+     "races": 818,
+     "stake": 81800,
+     "ret": 88420,
+     "net": 6620,
+     "roi": 108.1,
+     "hit_rate": 72.0,
+     "max_dd": 1170,
+     "max_miss": 4,
+     "z": 1.5
+    },
+    "test": {
+     "races": 486,
+     "stake": 48600,
+     "ret": 50790,
+     "net": 2190,
+     "roi": 104.5,
+     "hit_rate": 75.7,
+     "max_dd": 1170,
+     "max_miss": 4,
+     "z": 1.29
+    },
+    "all": {
+     "races": 1304,
+     "stake": 130400,
+     "ret": 139210,
+     "net": 8810,
+     "roi": 106.8,
+     "hit_rate": 73.4,
+     "max_dd": 1340,
+     "max_miss": 4,
+     "z": 1.87
+    }
+   },
+   "variant": {
+    "train": {
+     "races": 799,
+     "stake": 79900,
+     "ret": 86730,
+     "net": 6830,
+     "roi": 108.5,
+     "hit_rate": 72.3,
+     "max_dd": 1170,
+     "max_miss": 4,
+     "z": 1.56
+    },
+    "test": {
+     "races": 470,
+     "stake": 47000,
+     "ret": 49250,
+     "net": 2250,
+     "roi": 104.8,
+     "hit_rate": 75.5,
+     "max_dd": 1070,
+     "max_miss": 4,
+     "z": 1.34
+    },
+    "all": {
+     "races": 1269,
+     "stake": 126900,
+     "ret": 135980,
+     "net": 9080,
+     "roi": 107.2,
+     "hit_rate": 73.5,
+     "max_dd": 1340,
+     "max_miss": 4,
+     "z": 1.93
+    }
+   }
+  },
+  "verdict": "改善",
+  "verdict_reason": "学習期間・検証期間の両方で損益が改善",
+  "adopted": true,
+  "lesson": "f_rivmax=7.5(強者なし)は除外が2〜3%と軽く、学習・検証とも回収率と損益が微改善。grid に追加して総当たりで競わせる。効果は小さいので forward で確認。次は複勝オッズ下限(hist由来)か2連複"
  }
 ]

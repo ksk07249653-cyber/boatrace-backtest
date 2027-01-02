@@ -195,6 +195,7 @@ STRATEGIES = {
                     {"tenji": 2, "motor": 35, "wind": 4, "kind": "fuku", "f_venue": "in_strong", "f_cls1": "B1", "f_type": "no_final"},
                     {"tenji": 2, "motor": 35, "wind": 4, "kind": "fuku", "f_venue": "in_mid", "f_cls1": "B1", "f_type": "no_final"},
                     {"tenji": 2, "motor": 35, "wind": 2, "kind": "fuku", "f_venue": "in_mid", "f_cls1": "B1", "f_type": "no_final"},
+                    {"tenji": 2, "motor": 35, "wind": 2, "kind": "fuku", "f_venue": "in_mid", "f_cls1": "B1", "f_type": "no_final", "f_rivmax": 7.5},
                 ]},
     "in_underdog": {"label": "格下の1号艇", "func": in_underdog,
                     "grid": _grid(below=[0.5, 1.0, 1.5, 2.0], kind=["tan", "fuku"])},
